@@ -257,10 +257,11 @@ main {
   .intro-video-element {
     object-fit: contain;
     width: 100%;
-    height: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
     max-width: 100vw;
-    max-height: 100vh;
-    transform: scale(2.1);
+    max-height: 100svh;
+    transform: none;
     transform-origin: center center;
   }
 }
@@ -1107,20 +1108,54 @@ main {
 @media (max-width: 768px) {
   .page-hero-banner,
   .page-hero-banner.video-hero {
-    min-height: 100svh;
-    padding: 105px 16px clamp(35px, 6vw, 50px);
+    min-height: clamp(415px, 56svh, 480px);
+    padding: 78px 16px 64px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    align-items: stretch;
+  }
+  .page-hero-banner .banner-video-bg,
+  .page-hero-banner.video-hero .banner-video-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    overflow: hidden;
+  }
+  .page-hero-banner .banner-video-elem,
+  .page-hero-banner.video-hero .banner-video-elem {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+  .page-hero-banner .cinematic-vignette-overlay,
+  .page-hero-banner.video-hero .cinematic-vignette-overlay {
+    opacity: 0.72;
   }
   .realm-chapter-header {
-    height: 230px;
-    padding: 22px 18px;
+    height: 220px;
+    padding: 20px 18px;
     border-radius: var(--radius-md);
     margin-bottom: 24px;
   }
+  .realm-video-wrap {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  .realm-video-wrap .cinematic-vignette-overlay {
+    opacity: 0.72;
+  }
+  .realm-header-content {
+    padding: 0;
+  }
   .realm-title {
-    font-size: 1.55rem;
+    font-size: 1.5rem;
   }
   .realm-desc {
     font-size: 0.85rem;
@@ -2563,20 +2598,52 @@ main {
     font-size: 1.15rem;
   }
   .hero-ocean-immersive {
-    padding: 105px 16px clamp(35px, 6vw, 50px);
-    min-height: 100svh;
+    padding: 78px 16px 64px;
+    min-height: clamp(415px, 56svh, 480px);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    align-items: stretch;
+  }
+  .hero-ocean-bg-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    overflow: hidden;
+  }
+  .hero-ocean-bg-layer .hero-ocean-video,
+  .hero-ocean-bg-layer .hero-ocean-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+  .hero-ocean-immersive .hero-gradient-overlay {
+    display: block;
+    background: linear-gradient(
+      180deg,
+      rgba(8, 19, 24, 0.42) 0%,
+      rgba(8, 19, 24, 0.08) 38%,
+      rgba(8, 19, 24, 0.25) 65%,
+      rgba(8, 19, 24, 0.72) 100%
+    );
+  }
+  .organic-dune-divider {
+    height: 52px;
   }
   .hero-ocean-container {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: stretch;
-    height: 100%;
-    min-height: calc(100svh - 155px);
+    flex: 1;
+    gap: 16px;
+    height: auto;
+    min-height: 0;
     width: 100%;
+    padding: 0;
     margin-bottom: 0;
   }
   
@@ -2608,7 +2675,7 @@ main {
     align-items: flex-start;
     gap: 6px;
     max-width: 290px;
-    margin-top: 16px;
+    margin-top: 0;
   }
   .hero-layout-left-up-right-down .hero-title-eyebrow {
     justify-content: flex-start;
@@ -2643,7 +2710,7 @@ main {
     align-items: flex-end;
     gap: 6px;
     max-width: 290px;
-    margin-top: 16px;
+    margin-top: 0;
   }
   .hero-layout-right-up-left-down .hero-title-eyebrow {
     justify-content: flex-end;
