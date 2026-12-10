@@ -23,14 +23,31 @@ document.addEventListener('DOMContentLoaded', () => {
   let introAudioActive = false;
   let introDismissed = false;
 
+  if (heroOceanVideo) {
+    heroOceanVideo.loop = true;
+    heroOceanVideo.muted = true;
+    heroOceanVideo.addEventListener('ended', () => {
+      heroOceanVideo.currentTime = 0;
+      heroOceanVideo.play().catch(() => {});
+    });
+  }
+
+  function playHeroVideoFromStart() {
+    if (!heroOceanVideo) return;
+    try {
+      heroOceanVideo.loop = true;
+      heroOceanVideo.muted = true;
+      heroOceanVideo.currentTime = 0;
+      heroOceanVideo.play().catch(() => {});
+    } catch (e) {}
+  }
+
   function closeIntro() {
     if (!introOverlay || introDismissed) return;
     introDismissed = true;
     introOverlay.classList.add('fade-out');
     document.body.classList.remove('intro-active');
-    if (heroOceanVideo) {
-      heroOceanVideo.play().catch(() => {});
-    }
+    playHeroVideoFromStart();
     if (introVideo) {
       setTimeout(() => {
         try {
@@ -65,6 +82,12 @@ document.addEventListener('DOMContentLoaded', () => {
     introAudioActive = false;
     introOverlay.classList.remove('fade-out');
     document.body.classList.add('intro-active');
+    if (heroOceanVideo) {
+      try {
+        heroOceanVideo.pause();
+        heroOceanVideo.currentTime = 0;
+      } catch (e) {}
+    }
     introVideo.currentTime = 0;
     introVideo.muted = false;
     introVideo.volume = 1.0;
@@ -97,9 +120,7 @@ document.addEventListener('DOMContentLoaded', () => {
       introOverlay.style.display = 'none';
       document.body.classList.remove('intro-active');
       introDismissed = true;
-      if (heroOceanVideo) {
-        heroOceanVideo.play().catch(() => {});
-      }
+      playHeroVideoFromStart();
     }
 
     // Auto dismiss as soon as the video animation ends
