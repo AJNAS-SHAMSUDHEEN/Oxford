@@ -13,7 +13,7 @@
 document.addEventListener('DOMContentLoaded', () => {
 
   // =========================================================================
-  // 1. CINEMATIC OPENING VIDEO ANIMATION (Pure Video with Sound)
+  // 1. HERO VIDEO PROGRESSIVE STREAMING & ON-DEMAND INTRO ANIMATION
   // =========================================================================
   const introOverlay = document.getElementById('openingVideoIntro');
   const introVideo = document.getElementById('introVideoElement');
@@ -21,7 +21,25 @@ document.addEventListener('DOMContentLoaded', () => {
   const heroOceanVideo = document.getElementById('heroOceanVideo');
 
   let introAudioActive = false;
-  let introDismissed = false;
+  let introDismissed = true;
+  let introTimeoutId = null;
+  let heroVideoLoaded = false;
+
+  function ensureHeroVideoStreaming() {
+    if (!heroOceanVideo) return;
+    if (!heroVideoLoaded) {
+      const sourceEl = heroOceanVideo.querySelector('source[data-src]');
+      if (sourceEl) {
+        sourceEl.setAttribute('src', sourceEl.getAttribute('data-src'));
+        sourceEl.removeAttribute('data-src');
+        heroOceanVideo.load();
+      }
+      heroVideoLoaded = true;
+    }
+    heroOceanVideo.loop = true;
+    heroOceanVideo.muted = true;
+    heroOceanVideo.play().catch(() => {});
+  }
 
   if (heroOceanVideo) {
     heroOceanVideo.loop = true;
@@ -30,13 +48,19 @@ document.addEventListener('DOMContentLoaded', () => {
       heroOceanVideo.currentTime = 0;
       heroOceanVideo.play().catch(() => {});
     });
+
+    // Defer 20MB hero video download until after initial load completes so tab never hangs
+    if (document.readyState === 'complete') {
+      ensureHeroVideoStreaming();
+    } else {
+      window.addEventListener('load', ensureHeroVideoStreaming, { once: true });
+    }
   }
 
   function playHeroVideoFromStart() {
     if (!heroOceanVideo) return;
     try {
-      heroOceanVideo.loop = true;
-      heroOceanVideo.muted = true;
+      ensureHeroVideoStreaming();
       heroOceanVideo.currentTime = 0;
       heroOceanVideo.play().catch(() => {});
     } catch (e) {}
@@ -45,6 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function closeIntro() {
     if (!introOverlay || introDismissed) return;
     introDismissed = true;
+    clearTimeout(introTimeoutId);
     introOverlay.classList.add('fade-out');
     document.body.classList.remove('intro-active');
     playHeroVideoFromStart();
@@ -63,7 +88,6 @@ document.addEventListener('DOMContentLoaded', () => {
     try {
       introVideo.muted = false;
       introVideo.volume = 1.0;
-      // If the video already played in silence, rewind to second 0 so user hears opening music
       if (introVideo.currentTime > 0.8) {
         introVideo.currentTime = 0;
       }
@@ -80,13 +104,17 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!introOverlay || !introVideo) return;
     introDismissed = false;
     introAudioActive = false;
+    clearTimeout(introTimeoutId);
+    introOverlay.style.display = '';
     introOverlay.classList.remove('fade-out');
     document.body.classList.add('intro-active');
     if (heroOceanVideo) {
       try {
         heroOceanVideo.pause();
-        heroOceanVideo.currentTime = 0;
       } catch (e) {}
+    }
+    if (introVideo.readyState === 0) {
+      introVideo.load();
     }
     introVideo.currentTime = 0;
     introVideo.muted = false;
@@ -97,41 +125,28 @@ document.addEventListener('DOMContentLoaded', () => {
       playPromise.then(() => {
         introAudioActive = true;
       }).catch(() => {
-        // If initial unmuted autoplay blocked by browser, play muted cleanly
         introVideo.muted = true;
-        introVideo.play().catch(() => {});
+        introVideo.play().catch(() => closeIntro());
       });
     }
+
+    // Safety fallback if video finishes or stalls
+    introTimeoutId = setTimeout(() => {
+      if (introOverlay && !introOverlay.classList.contains('fade-out')) {
+        closeIntro();
+      }
+    }, 9000);
   }
 
   if (introOverlay && introVideo) {
-    // Only show intro when refreshing the page or on first open of the site
-    const navEntries = (window.performance && performance.getEntriesByType) ? performance.getEntriesByType('navigation') : [];
-    const isReload = navEntries.length > 0 && navEntries[0].type === 'reload';
-    const isFirstOpen = !sessionStorage.getItem('oxford_intro_shown');
+    // Render main site immediately without a blocking white intro screen
+    introOverlay.classList.add('fade-out');
+    document.body.classList.remove('intro-active');
 
-    if (isReload || isFirstOpen) {
-      sessionStorage.setItem('oxford_intro_shown', 'true');
-      document.body.classList.add('intro-active');
-      startIntro();
-    } else {
-      // Normal navigation (e.g. clicked Home from menu) -> skip intro
-      introOverlay.classList.add('fade-out');
-      introOverlay.style.display = 'none';
-      document.body.classList.remove('intro-active');
-      introDismissed = true;
-      playHeroVideoFromStart();
-    }
+    introVideo.addEventListener('ended', closeIntro);
+    introVideo.addEventListener('error', closeIntro);
 
-    // Auto dismiss as soon as the video animation ends
-    introVideo.addEventListener('ended', () => {
-      closeIntro();
-    });
-
-    // Clicking anywhere on the overlay/video:
-    // If not unmuted yet, unmute and play with sound!
-    // If already unmuted, clicking acts as skip.
-    introOverlay.addEventListener('click', (e) => {
+    introOverlay.addEventListener('click', () => {
       if (!introAudioActive) {
         activateSoundAndPlay();
       } else {
@@ -139,7 +154,6 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
 
-    // Any keydown or touch on the window un-mutes audio immediately
     const globalUnmuteGesture = () => {
       if (introOverlay && !introOverlay.classList.contains('fade-out') && !introAudioActive) {
         activateSoundAndPlay();
@@ -153,13 +167,6 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
     window.addEventListener('touchstart', globalUnmuteGesture, { passive: true });
-
-    // Fallback timer: dismiss if finished or stuck after 9s (video is 7.04s)
-    setTimeout(() => {
-      if (introOverlay && !introOverlay.classList.contains('fade-out')) {
-        closeIntro();
-      }
-    }, 9000);
   }
 
   // Replay intro trigger in footer

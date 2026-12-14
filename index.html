@@ -10,11 +10,12 @@
   <!-- Google Fonts: Outfit for Bold Architectural Headlines & Plus Jakarta Sans for Body -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 
   <link rel="stylesheet" href="styles.css">
 </head>
-<body class="intro-active">
+<body>
 
   <!-- Low-Opacity Subtle Background Watermark Texture (White Theme) -->
   <div class="site-bg-overlay" aria-hidden="true"></div>
@@ -35,9 +36,9 @@
   <!-- =========================================================================
        1. CINEMATIC OPENING VIDEO ANIMATION OVERLAY (Pure Video Only, No Buttons)
        ========================================================================= -->
-  <div class="opening-intro-overlay" id="openingVideoIntro" aria-label="Cinematic Opening Animation">
+  <div class="opening-intro-overlay fade-out" id="openingVideoIntro" aria-label="Cinematic Opening Animation">
     <div class="intro-video-container">
-      <video id="introVideoElement" class="intro-video-element" playsinline preload="auto">
+      <video id="introVideoElement" class="intro-video-element" muted playsinline preload="none">
         <source src="images/oxford logo land.mp4" type="video/mp4">
         Your browser does not support HTML5 video.
       </video>
@@ -85,8 +86,8 @@
     <section class="hero-ocean-immersive" id="hero">
       <!-- Full Bleed Luxury Adventure Visual Background -->
       <div class="hero-ocean-bg-layer">
-        <video class="hero-ocean-video" autoplay muted loop playsinline preload="auto" poster="images/hero_scene_poster.jpg" id="heroOceanVideo">
-          <source src="Untitled_Scene_12-10_06_25_03_20261210120511.mp4" type="video/mp4">
+        <video class="hero-ocean-video" autoplay muted loop playsinline preload="none" poster="images/hero_scene_poster.jpg" id="heroOceanVideo">
+          <source data-src="Untitled_Scene_12-10_06_25_03_20261210120511.mp4" type="video/mp4">
           <img src="images/hero_scene_poster.jpg" alt="Desert dune bashing adventure in a luxury 4x4 across golden dunes at sunset" class="hero-ocean-img">
         </video>
       </div>
@@ -151,7 +152,7 @@
         <div class="coverflow-track" id="coverflowTrack">
           <!-- Slide 1 -->
           <div class="coverflow-card" data-index="0" data-category="dunes">
-            <img src="images/qatar_desert_safari.jpg" alt="Inland Sea Safari">
+            <img src="images/qatar_desert_safari.jpg" alt="Inland Sea Safari" loading="lazy" decoding="async">
             <div class="coverflow-card-overlay">
               <span class="card-floating-badge">Inland Sea</span>
               <div>
@@ -164,7 +165,7 @@
 
           <!-- Slide 2 -->
           <div class="coverflow-card" data-index="1" data-category="yacht">
-            <img src="images/hero_luxury_ocean.jpg" alt="Luxury Turquoise Ocean Yacht">
+            <img src="images/hero_luxury_ocean.jpg" alt="Luxury Turquoise Ocean Yacht" loading="lazy" decoding="async">
             <div class="coverflow-card-overlay">
               <span class="card-floating-badge">Arabian Gulf</span>
               <div>
@@ -177,7 +178,7 @@
 
           <!-- Slide 3 -->
           <div class="coverflow-card active" data-index="2" data-category="sky">
-            <img src="images/skydive_qatar_desert.jpg" alt="15,000 Ft Skydiving">
+            <img src="images/skydive_qatar_desert.jpg" alt="15,000 Ft Skydiving" loading="lazy" decoding="async">
             <div class="coverflow-card-overlay">
               <span class="card-floating-badge">15,000 Ft</span>
               <div>
@@ -190,7 +191,7 @@
 
           <!-- Slide 4 -->
           <div class="coverflow-card" data-index="3" data-category="kayak">
-            <img src="images/kayaker_adventure.jpg" alt="Purple Island Mangroves">
+            <img src="images/kayaker_adventure.jpg" alt="Purple Island Mangroves" loading="lazy" decoding="async">
             <div class="coverflow-card-overlay">
               <span class="card-floating-badge">Mangroves</span>
               <div>
@@ -203,7 +204,7 @@
 
           <!-- Slide 5 -->
           <div class="coverflow-card" data-index="4" data-category="balloon">
-            <img src="images/hot_air_balloon.jpg" alt="Sunrise Hot Air Balloon">
+            <img src="images/hot_air_balloon.jpg" alt="Sunrise Hot Air Balloon" loading="lazy" decoding="async">
             <div class="coverflow-card-overlay">
               <span class="card-floating-badge">Sunrise Skies</span>
               <div>
@@ -253,7 +254,7 @@
         <!-- Card 1: Inland Sea Dune Bashing -->
         <div class="luxury-card reveal" data-category="land">
           <div class="luxury-card-media">
-            <img src="images/qatar_desert_safari.jpg" alt="Inland Sea 4x4 Dune Bashing Qatar" class="luxury-card-img">
+            <img src="images/qatar_desert_safari.jpg" alt="Inland Sea 4x4 Dune Bashing Qatar" class="luxury-card-img" loading="lazy" decoding="async">
             <span class="card-floating-badge">Desert & Land</span>
           </div>
           <div class="luxury-card-body">
@@ -295,7 +296,7 @@
         <!-- Card 2: 15,000 Ft Skydiving -->
         <div class="luxury-card reveal delay-1" data-category="air">
           <div class="luxury-card-media">
-            <img src="images/skydive_qatar_desert.jpg" alt="15,000 Ft Tandem Skydiving Qatar" class="luxury-card-img">
+            <img src="images/skydive_qatar_desert.jpg" alt="15,000 Ft Tandem Skydiving Qatar" class="luxury-card-img" loading="lazy" decoding="async">
             <span class="card-floating-badge">Air & Sky</span>
           </div>
           <div class="luxury-card-body">
@@ -337,7 +338,7 @@
         <!-- Card 3: Luxury Yacht Charter -->
         <div class="luxury-card reveal delay-2" data-category="water">
           <div class="luxury-card-media">
-            <img src="images/qatar_luxury_yacht.jpg" alt="Private Luxury Yacht Charter Doha" class="luxury-card-img">
+            <img src="images/qatar_luxury_yacht.jpg" alt="Private Luxury Yacht Charter Doha" class="luxury-card-img" loading="lazy" decoding="async">
             <span class="card-floating-badge">Ocean & Marine</span>
           </div>
           <div class="luxury-card-body">
@@ -379,7 +380,7 @@
         <!-- Card 4: Purple Island Mangrove Kayaking -->
         <div class="luxury-card reveal" data-category="water">
           <div class="luxury-card-media">
-            <img src="images/kayaker_adventure.jpg" alt="Purple Island Mangroves Kayaking Qatar" class="luxury-card-img">
+            <img src="images/kayaker_adventure.jpg" alt="Purple Island Mangroves Kayaking Qatar" class="luxury-card-img" loading="lazy" decoding="async">
             <span class="card-floating-badge">Eco & Marine</span>
           </div>
           <div class="luxury-card-body">
@@ -421,7 +422,7 @@
         <!-- Card 5: Sunrise Hot Air Balloon -->
         <div class="luxury-card reveal delay-1" data-category="air">
           <div class="luxury-card-media">
-            <img src="images/hot_air_balloon.jpg" alt="Sunrise Hot Air Balloon Flight" class="luxury-card-img">
+            <img src="images/hot_air_balloon.jpg" alt="Sunrise Hot Air Balloon Flight" class="luxury-card-img" loading="lazy" decoding="async">
             <span class="card-floating-badge">Air & Sky</span>
           </div>
           <div class="luxury-card-body">
@@ -463,7 +464,7 @@
         <!-- Card 6: VIP Bedouin Glamping -->
         <div class="luxury-card reveal delay-2" data-category="land">
           <div class="luxury-card-media">
-            <img src="images/camping_mountains.jpg" alt="VIP Bedouin Desert Glamping" class="luxury-card-img">
+            <img src="images/camping_mountains.jpg" alt="VIP Bedouin Desert Glamping" class="luxury-card-img" loading="lazy" decoding="async">
             <span class="card-floating-badge">Overnight VIP</span>
           </div>
           <div class="luxury-card-body">
@@ -505,7 +506,7 @@
         <!-- Card 7: Arabian Coral Reef Scuba -->
         <div class="luxury-card reveal" data-category="water">
           <div class="luxury-card-media">
-            <img src="images/scuba_coral_reef.jpg" alt="Arabian Coral Reef Scuba Diving Qatar" class="luxury-card-img">
+            <img src="images/scuba_coral_reef.jpg" alt="Arabian Coral Reef Scuba Diving Qatar" class="luxury-card-img" loading="lazy" decoding="async">
             <span class="card-floating-badge">Ocean & Marine</span>
           </div>
           <div class="luxury-card-body">
@@ -547,7 +548,7 @@
         <!-- Card 8: Coastal Dune Paragliding -->
         <div class="luxury-card reveal delay-1" data-category="air">
           <div class="luxury-card-media">
-            <img src="images/paraglider_mountain.jpg" alt="Coastal Dune Paragliding Qatar" class="luxury-card-img">
+            <img src="images/paraglider_mountain.jpg" alt="Coastal Dune Paragliding Qatar" class="luxury-card-img" loading="lazy" decoding="async">
             <span class="card-floating-badge">Air & Sky</span>
           </div>
           <div class="luxury-card-body">
@@ -606,7 +607,7 @@
         <!-- Trilogy 1: Khor Al Adaid Inland Sea -->
         <div class="signature-panel reveal">
           <div class="signature-panel-visual">
-            <img src="images/qatar_desert_safari.jpg" alt="Khor Al Adaid UNESCO Inland Sea Safari">
+            <img src="images/qatar_desert_safari.jpg" alt="Khor Al Adaid UNESCO Inland Sea Safari" loading="lazy" decoding="async">
           </div>
           <div class="signature-panel-content">
             <span class="signature-badge">UNESCO Natural Reserve</span>
@@ -645,7 +646,7 @@
             </div>
           </div>
           <div class="signature-panel-visual">
-            <img src="images/qatar_luxury_yacht.jpg" alt="Doha Skyline Private Yacht Charter">
+            <img src="images/qatar_luxury_yacht.jpg" alt="Doha Skyline Private Yacht Charter" loading="lazy" decoding="async">
           </div>
         </div>
 
@@ -712,7 +713,7 @@
       <div class="destinations-panoramic-grid">
 
         <div class="panoramic-card reveal">
-          <img src="images/qatar_desert_safari.jpg" alt="Khor Al Adaid Qatar" class="panoramic-card-bg">
+          <img src="images/qatar_desert_safari.jpg" alt="Khor Al Adaid Qatar" class="panoramic-card-bg" loading="lazy" decoding="async">
           <div class="panoramic-card-overlay">
             <span class="panoramic-top-tag">State of Qatar</span>
             <div>
@@ -724,7 +725,7 @@
         </div>
 
         <div class="panoramic-card reveal delay-1">
-          <img src="images/skydive_interlaken.jpg" alt="Swiss Alps Interlaken" class="panoramic-card-bg">
+          <img src="images/skydive_interlaken.jpg" alt="Swiss Alps Interlaken" class="panoramic-card-bg" loading="lazy" decoding="async">
           <div class="panoramic-card-overlay">
             <span class="panoramic-top-tag">Switzerland</span>
             <div>
@@ -736,7 +737,7 @@
         </div>
 
         <div class="panoramic-card reveal delay-2">
-          <img src="images/skydive_queenstown.jpg" alt="Queenstown New Zealand" class="panoramic-card-bg">
+          <img src="images/skydive_queenstown.jpg" alt="Queenstown New Zealand" class="panoramic-card-bg" loading="lazy" decoding="async">
           <div class="panoramic-card-overlay">
             <span class="panoramic-top-tag">New Zealand</span>
             <div>
@@ -930,7 +931,7 @@
 
         <div class="footer-brand-summary">
           <div class="footer-brand-logo-wrap">
-            <img src="images/Vector-Smart-Object.png" alt="Oxford Adventure Tourism Logo">
+            <img src="images/Vector-Smart-Object.png" alt="Oxford Adventure Tourism Logo" loading="lazy" decoding="async">
             <div class="brand-name-group">
               <span class="brand-main">OXFORD</span>
               <span class="brand-tagline">Adventure Tourism</span>
