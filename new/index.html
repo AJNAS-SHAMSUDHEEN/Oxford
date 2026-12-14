@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverse Magnetic Background Logo</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+            background-color: #ffffff;
+            /* Adjust to match your site's background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            /* Keeps it as a background element */
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="logoCanvas"></canvas>
+
+    <script>
+        const canvas = document.getElementById('logoCanvas');
+        const ctx = canvas.getContext('2d', { willReadFrequently: true });
+
+        // Handle window resizing
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        let particleArray = [];
+
+        // Mouse object to track coordinates and interaction radius
+        const mouse = {
+            x: null,
+            y: null,
+            radius: 90 // Magnetic influence radius
+        };
+
+        window.addEventListener('mousemove', function (event) {
+            mouse.x = event.clientX;
+            mouse.y = event.clientY;
+        });
+
+        function clearMouse() {
+            mouse.x = null;
+            mouse.y = null;
+        }
+        window.addEventListener('mouseout', clearMouse);
+        window.addEventListener('mouseleave', clearMouse);
+
+        const image = new Image();
+        // Referencing your specific file verbatim
+        image.src = 'Vector-Smart-Object.original.png';
+
+        image.addEventListener('load', function () {
+            // Scale the image down if it's too large, or draw it at its native size
+            const imgWidth = image.width > 800 ? 800 : image.width;
+            const imgHeight = (imgWidth / image.width) * image.height;
+
+            const startX = (canvas.width / 2) - (imgWidth / 2);
+            const startY = (canvas.height / 2) - (imgHeight / 2);
+
+            // Draw image temporarily to read its pixel data
+            ctx.drawImage(image, startX, startY, imgWidth, imgHeight);
+            const imageData = ctx.getImageData(startX, startY, imgWidth, imgHeight);
+
+            // Clear the static image so we can render the particles instead
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            class Particle {
+                constructor(x, y, color) {
+                    this.x = x + startX;
+                    this.y = y + startY;
+                    this.baseX = this.x; // Original grid position
+                    this.baseY = this.y;
+                    this.size = 2;       // Radius of dot
+                    this.color = color;
+                    // Ease factor: smooth liquid response without oscillation or tearing
+                    this.ease = 0.09;
+                }
+
+                draw() {
+                    ctx.fillStyle = this.color;
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                update() {
+                    let targetX = this.baseX;
+                    let targetY = this.baseY;
+
+                    if (mouse.x != null && mouse.y != null) {
+                        const dx = this.baseX - mouse.x;
+                        const dy = this.baseY - mouse.y;
+                        const dist = Math.hypot(dx, dy);
+
+                        // Smooth quadratic falloff:
+                        // No hard circle edge, no boundary ring, and no random scatter.
+                        // Dots part smoothly like magnetic liquid and keep their relative order.
+                        if (dist < mouse.radius && dist > 0.001) {
+                            const norm = dist / mouse.radius; // 0 (center) to 1 (outer)
+                            const maxPush = 38; // Strictly < mouse.radius / 2 to prevent any dot pileup
+                            const smoothForce = Math.pow(1 - norm, 2) * maxPush;
+
+                            targetX = this.baseX + (dx / dist) * smoothForce;
+                            targetY = this.baseY + (dy / dist) * smoothForce;
+                        }
+                    }
+
+                    // Buttery smooth ease towards target (no jitter, no snapping)
+                    this.x += (targetX - this.x) * this.ease;
+                    this.y += (targetY - this.y) * this.ease;
+                }
+            }
+
+            function init() {
+                particleArray = [];
+                // The step controls performance/density. 
+                // x += 4 and y += 4 means we skip pixels to create a dotted particle grid. 
+                // Decrease to 2 for higher density, increase to 6 for better performance.
+                const step = 4;
+
+                for (let y = 0; y < imageData.height; y += step) {
+                    for (let x = 0; x < imageData.width; x += step) {
+                        const index = (y * imageData.width + x) * 4;
+                        const alpha = imageData.data[index + 3];
+
+                        // If pixel is not transparent, create a particle
+                        if (alpha > 128) {
+                            const r = imageData.data[index];
+                            const g = imageData.data[index + 1];
+                            const b = imageData.data[index + 2];
+                            const color = `rgba(${r}, ${g}, ${b}, ${alpha / 255})`;
+
+                            particleArray.push(new Particle(x, y, color));
+                        }
+                    }
+                }
+            }
+
+            function animate() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                for (let i = 0; i < particleArray.length; i++) {
+                    particleArray[i].draw();
+                    particleArray[i].update();
+                }
+                requestAnimationFrame(animate);
+            }
+
+            init();
+            animate();
+        });
+    </script>
+</body>
+
+</html>
