@@ -15,7 +15,7 @@
 
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="intro-active">
 
   <!-- Low-Opacity Subtle Background Watermark Texture (White Theme) -->
   <div class="site-bg-overlay" aria-hidden="true"></div>
@@ -36,9 +36,9 @@
   <!-- =========================================================================
        1. CINEMATIC OPENING VIDEO ANIMATION OVERLAY (Pure Video Only, No Buttons)
        ========================================================================= -->
-  <div class="opening-intro-overlay fade-out" id="openingVideoIntro" aria-label="Cinematic Opening Animation">
+  <div class="opening-intro-overlay" id="openingVideoIntro" aria-label="Cinematic Opening Animation">
     <div class="intro-video-container">
-      <video id="introVideoElement" class="intro-video-element" muted playsinline preload="none">
+      <video id="introVideoElement" class="intro-video-element" autoplay muted playsinline preload="auto">
         <source src="images/oxford logo land.mp4" type="video/mp4">
         Your browser does not support HTML5 video.
       </video>
@@ -59,9 +59,8 @@
       <!-- Desktop Navigation Links -->
       <nav class="header-nav-links" id="headerNavLinks">
         <a href="index.html" class="nav-item-link active">Home</a>
-        <a href="adventures.html" class="nav-item-link">Adventures</a>
-        <a href="destinations.html" class="nav-item-link">Destinations</a>
-        <a href="skydiving.html" class="nav-item-link">Skydiving</a>
+        <a href="packages.html" class="nav-item-link">Tour Packages</a>
+        <a href="services.html" class="nav-item-link">Services</a>
         <a href="about.html" class="nav-item-link">About Us</a>
         <a href="contact.html" class="nav-item-link">Contact</a>
       </nav>
@@ -87,7 +86,7 @@
       <!-- Full Bleed Luxury Adventure Visual Background -->
       <div class="hero-ocean-bg-layer">
         <video class="hero-ocean-video" autoplay muted loop playsinline preload="none" poster="images/hero_scene_poster.jpg" id="heroOceanVideo">
-          <source data-src="Untitled_Scene_12-10_06_25_03_20261210120511.mp4" type="video/mp4">
+          <source data-src="images/hero_scene_web.mp4" type="video/mp4">
           <img src="images/hero_scene_poster.jpg" alt="Desert dune bashing adventure in a luxury 4x4 across golden dunes at sunset" class="hero-ocean-img">
         </video>
       </div>
@@ -140,11 +139,11 @@
       <!-- Filter tabs for coverflow -->
       <div class="filter-tabs-bar reveal" style="justify-content: center; margin-bottom: 24px;">
         <button class="filter-tab-pill active" data-coverflow-filter="all">All</button>
-        <button class="filter-tab-pill" data-coverflow-filter="dunes">Inland Sea</button>
-        <button class="filter-tab-pill" data-coverflow-filter="sky">Skydiving</button>
-        <button class="filter-tab-pill" data-coverflow-filter="yacht">Luxury Yacht</button>
+        <button class="filter-tab-pill" data-coverflow-filter="dunes">Desert Safari</button>
+        <button class="filter-tab-pill" data-coverflow-filter="city">Doha City</button>
         <button class="filter-tab-pill" data-coverflow-filter="kayak">Purple Island</button>
-        <button class="filter-tab-pill" data-coverflow-filter="balloon">Ballooning</button>
+        <button class="filter-tab-pill" data-coverflow-filter="zekreet">Zekreet</button>
+        <button class="filter-tab-pill" data-coverflow-filter="dhow">Dhow Cruise</button>
       </div>
 
       <!-- 3D Carousel Coverflow Track -->
@@ -152,38 +151,38 @@
         <div class="coverflow-track" id="coverflowTrack">
           <!-- Slide 1 -->
           <div class="coverflow-card" data-index="0" data-category="dunes">
-            <img src="images/qatar_desert_safari.jpg" alt="Inland Sea Safari" loading="lazy" decoding="async">
+            <img src="images/tour packages/dessert-safari-4hr-1000x600.webp" alt="Desert Safari Inland Sea" loading="lazy" decoding="async">
             <div class="coverflow-card-overlay">
-              <span class="card-floating-badge">Inland Sea</span>
+              <span class="card-floating-badge">Desert Safari</span>
               <div>
-                <h4 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff;">Dune Sunset</h4>
-                <p style="font-size: 0.85rem; color: var(--palette-champagne-pink);">Khor Al Adaid • 50m Dunes</p>
+                <h4 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff;">Inland Sea Dunes</h4>
+                <p style="font-size: 0.85rem; color: var(--palette-champagne-pink);">4 &amp; 8 Hr 4x4 Desert Safari</p>
               </div>
               <button class="coverflow-play-btn" aria-label="View photo">↗</button>
             </div>
           </div>
 
           <!-- Slide 2 -->
-          <div class="coverflow-card" data-index="1" data-category="yacht">
-            <img src="images/hero_luxury_ocean.jpg" alt="Luxury Turquoise Ocean Yacht" loading="lazy" decoding="async">
+          <div class="coverflow-card" data-index="1" data-category="dhow">
+            <img src="images/tour packages/dubai-dhow-cruise-3-1000x600-yatch-trip.webp" alt="Dhow Boat & Yacht Trip Doha" loading="lazy" decoding="async">
             <div class="coverflow-card-overlay">
-              <span class="card-floating-badge">Arabian Gulf</span>
+              <span class="card-floating-badge">Dhow &amp; Yacht</span>
               <div>
-                <h4 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff;">Turquoise Waters</h4>
-                <p style="font-size: 0.85rem; color: var(--palette-champagne-pink);">Safliya Island Anchor</p>
+                <h4 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff;">Doha Bay Cruise</h4>
+                <p style="font-size: 0.85rem; color: var(--palette-champagne-pink);">Traditional Wooden Dhow</p>
               </div>
               <button class="coverflow-play-btn" aria-label="View photo">↗</button>
             </div>
           </div>
 
           <!-- Slide 3 -->
-          <div class="coverflow-card active" data-index="2" data-category="sky">
-            <img src="images/skydive_qatar_desert.jpg" alt="15,000 Ft Skydiving" loading="lazy" decoding="async">
+          <div class="coverflow-card active" data-index="2" data-category="city">
+            <img src="images/tour packages/Doha-City-Tour-8Hrs-.webp" alt="Doha City Tour Skyline" loading="lazy" decoding="async">
             <div class="coverflow-card-overlay">
-              <span class="card-floating-badge">15,000 Ft</span>
+              <span class="card-floating-badge">Doha City</span>
               <div>
-                <h4 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff;">Freefall Horizon</h4>
-                <p style="font-size: 0.85rem; color: var(--palette-champagne-pink);">Qatar Coast Dropzone</p>
+                <h4 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff;">City &amp; Heritage</h4>
+                <p style="font-size: 0.85rem; color: var(--palette-champagne-pink);">Souq Waqif, Katara &amp; The Pearl</p>
               </div>
               <button class="coverflow-play-btn" aria-label="View photo">↗</button>
             </div>
@@ -191,25 +190,25 @@
 
           <!-- Slide 4 -->
           <div class="coverflow-card" data-index="3" data-category="kayak">
-            <img src="images/kayaker_adventure.jpg" alt="Purple Island Mangroves" loading="lazy" decoding="async">
+            <img src="images/tour packages/kayaking-purple-island.webp" alt="Kayaking Purple Island Al Thakira" loading="lazy" decoding="async">
             <div class="coverflow-card-overlay">
-              <span class="card-floating-badge">Mangroves</span>
+              <span class="card-floating-badge">Purple Island</span>
               <div>
-                <h4 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff;">Purple Island Eco</h4>
-                <p style="font-size: 0.85rem; color: var(--palette-champagne-pink);">Al Thakira Channels</p>
+                <h4 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff;">Mangrove Kayaking</h4>
+                <p style="font-size: 0.85rem; color: var(--palette-champagne-pink);">Al Thakira Reserve (5 Hrs)</p>
               </div>
               <button class="coverflow-play-btn" aria-label="View photo">↗</button>
             </div>
           </div>
 
           <!-- Slide 5 -->
-          <div class="coverflow-card" data-index="4" data-category="balloon">
-            <img src="images/hot_air_balloon.jpg" alt="Sunrise Hot Air Balloon" loading="lazy" decoding="async">
+          <div class="coverflow-card" data-index="4" data-category="zekreet">
+            <img src="images/tour packages/zakreet-and-richard-serra-tour.webp" alt="Zekreet and Richard Serra West Coast" loading="lazy" decoding="async">
             <div class="coverflow-card-overlay">
-              <span class="card-floating-badge">Sunrise Skies</span>
+              <span class="card-floating-badge">West Coast</span>
               <div>
-                <h4 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff;">Golden Flight</h4>
-                <p style="font-size: 0.85rem; color: var(--palette-champagne-pink);">3,500 Ft Arabian Dunes</p>
+                <h4 style="font-family: var(--font-display); font-size: 1.3rem; color: #fff;">Zekreet &amp; Richard Serra</h4>
+                <p style="font-size: 0.85rem; color: var(--palette-champagne-pink);">East-West / West-East Sculptures</p>
               </div>
               <button class="coverflow-play-btn" aria-label="View photo">↗</button>
             </div>
@@ -228,64 +227,53 @@
     </section>
 
     <!-- =========================================================================
-         5. CURATED OFFERINGS SECTION (Tirol & Mobile Card Layouts)
+         5. FEATURED TOUR PACKAGES SECTION (Real Oxford Packages)
          ========================================================================= -->
     <section class="luxury-section" id="offerings">
       <div class="section-head-editorial reveal">
         <div>
-          <span class="section-tag-caps">✦ Curated Expeditions</span>
-          <h2 class="section-title-large">Choose Your Frontier</h2>
-          <p class="section-desc-lead">Handcrafted luxury odysseys across Qatar.</p>
+          <span class="section-tag-caps">✦ Tour Packages</span>
+          <h2 class="section-title-large">Featured Qatar Experiences</h2>
+          <p class="section-desc-lead">Handcrafted private tours across Doha, the Inland Sea, UNESCO heritage forts, and Qatar’s coastline.</p>
         </div>
-        <a href="adventures.html" class="btn-pill-glass">View All Journeys <span class="arrow">↗</span></a>
+        <a href="packages.html" class="btn-pill-glass">View All 21 Packages <span class="arrow">↗</span></a>
       </div>
 
       <!-- Category Filter Pills -->
       <div class="filter-tabs-bar reveal">
-        <button class="filter-tab-pill active" data-filter="all">All Experiences</button>
-        <button class="filter-tab-pill" data-filter="land">Desert & Land</button>
-        <button class="filter-tab-pill" data-filter="air">Air & Sky</button>
-        <button class="filter-tab-pill" data-filter="water">Ocean & Marine</button>
+        <button class="filter-tab-pill active" data-filter="all">All Packages</button>
+        <button class="filter-tab-pill" data-filter="city">City &amp; Heritage</button>
+        <button class="filter-tab-pill" data-filter="desert">Desert &amp; Coast</button>
+        <button class="filter-tab-pill" data-filter="marine">Marine &amp; Cruise</button>
       </div>
 
-      <!-- The Cards Grid (Tirol / Mobile Card Layout) -->
+      <!-- The Cards Grid (8 Flagship Real Packages) -->
       <div class="adventures-luxury-grid">
 
-        <!-- Card 1: Inland Sea Dune Bashing -->
-        <div class="luxury-card reveal" data-category="land">
+        <!-- Card 1: Doha City Tour (4 Hrs) -->
+        <div class="luxury-card reveal" data-category="city">
           <div class="luxury-card-media">
-            <img src="images/qatar_desert_safari.jpg" alt="Inland Sea 4x4 Dune Bashing Qatar" class="luxury-card-img" loading="lazy" decoding="async">
-            <span class="card-floating-badge">Desert & Land</span>
+            <img src="images/tour packages/Doha-City-Tour-4-Hrs-.webp" alt="Doha City Tour 4 Hours" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">City &amp; Heritage</span>
           </div>
           <div class="luxury-card-body">
             <div class="card-social-row">
               <span class="card-rating-wrap">★ 4.9</span>
-              <div class="card-joined-wrap">
-                <div class="avatar-stack">
-                  <span class="avatar-dot">ES</span>
-                  <span class="avatar-dot">MA</span>
-                  <span class="avatar-dot">DL</span>
-                </div>
-                <span class="avatar-joined-text">+500 joined</span>
-              </div>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
             </div>
-
             <div class="card-title-price-row">
-              <h3 class="card-title-text">Inland Sea Safari</h3>
+              <h3 class="card-title-text">Doha City Tour (4 Hrs)</h3>
             </div>
-
-            <p class="card-desc-text">Traverse towering golden sand dunes where the sea enters the desert heart. Includes sandboarding, camel rides, and private Bedouin camp tea.</p>
-
+            <p class="card-desc-text">Choose from three curated city routes with a licensed guide covering Souq Waqif, Corniche, Katara Cultural Village, The Pearl, and MIA / NMOQ museums.</p>
             <div class="card-specs-row">
-              <span>⏱ 5–6 Hours</span> • <span>🚙 V8 Land Cruiser</span> • <span>📍 Khor Al Adaid</span>
+              <span>🏙 3 Routes</span> • <span>🗣 Guide</span> • <span>📶 Wi-Fi</span>
             </div>
-
             <div class="card-booking-actions">
-              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%2C%20I%20want%20to%20reserve%20the%20Inland%20Sea%20Safari" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Doha%20City%20Tour%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
                 <span>WhatsApp</span>
               </a>
-              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Inland%20Sea%20Safari&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Inland%20Sea%20Safari.%0A%0AThank%20you!" class="card-btn-mail" aria-label="Inquire via Email">
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Doha%20City%20Tour%20(4%20Hrs)" class="card-btn-mail" aria-label="Inquire via Email">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 <span>Email</span>
               </a>
@@ -293,41 +281,30 @@
           </div>
         </div>
 
-        <!-- Card 2: 15,000 Ft Skydiving -->
-        <div class="luxury-card reveal delay-1" data-category="air">
+        <!-- Card 2: Desert Safari (8 Hrs) -->
+        <div class="luxury-card reveal delay-1" data-category="desert">
           <div class="luxury-card-media">
-            <img src="images/skydive_qatar_desert.jpg" alt="15,000 Ft Tandem Skydiving Qatar" class="luxury-card-img" loading="lazy" decoding="async">
-            <span class="card-floating-badge">Air & Sky</span>
+            <img src="images/tour packages/desert-8hr-1000x600.webp" alt="Desert Safari 8 Hours Inland Sea Camp" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Desert &amp; Coast</span>
           </div>
           <div class="luxury-card-body">
             <div class="card-social-row">
               <span class="card-rating-wrap">★ 5.0</span>
-              <div class="card-joined-wrap">
-                <div class="avatar-stack">
-                  <span class="avatar-dot">AK</span>
-                  <span class="avatar-dot">JR</span>
-                  <span class="avatar-dot">SM</span>
-                </div>
-                <span class="avatar-joined-text">+380 jumped</span>
-              </div>
+              <span class="avatar-joined-text">⏱ 8 Hours</span>
             </div>
-
             <div class="card-title-price-row">
-              <h3 class="card-title-text">15,000 Ft Tandem Jump</h3>
+              <h3 class="card-title-text">Desert Safari (8 Hrs)</h3>
             </div>
-
-            <p class="card-desc-text">Freefall at 200 km/h with panoramic aerial views of turquoise Persian Gulf waters meeting towering coastal dunes alongside certified USPA master instructors.</p>
-
+            <p class="card-desc-text">Full-day desert adventure with exhilarating dune bashing, scenic Inland Sea views along the Saudi border, and lunch or dinner at a 5-star desert camp.</p>
             <div class="card-specs-row">
-              <span>⏱ 3 Hours</span> • <span>🪂 60s Freefall</span> • <span>🎥 4K Video</span>
+              <span>🏜 Inland Sea</span> • <span>⛺ 5-Star Camp</span> • <span>🚙 4x4</span>
             </div>
-
             <div class="card-booking-actions">
-              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%2C%20I%20want%20to%20book%20the%2015000%20Ft%20Tandem%20Skydiving" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Desert%20Safari%20(8%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
                 <span>WhatsApp</span>
               </a>
-              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%2015,000%20Ft%20Tandem%20Skydiving&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%2015,000%20Ft%20Tandem%20Skydiving.%0A%0AThank%20you!" class="card-btn-mail" aria-label="Inquire via Email">
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Desert%20Safari%20(8%20Hrs)" class="card-btn-mail" aria-label="Inquire via Email">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 <span>Email</span>
               </a>
@@ -335,41 +312,30 @@
           </div>
         </div>
 
-        <!-- Card 3: Luxury Yacht Charter -->
-        <div class="luxury-card reveal delay-2" data-category="water">
+        <!-- Card 3: Education City Tour (4 Hrs) -->
+        <div class="luxury-card reveal delay-2" data-category="city">
           <div class="luxury-card-media">
-            <img src="images/qatar_luxury_yacht.jpg" alt="Private Luxury Yacht Charter Doha" class="luxury-card-img" loading="lazy" decoding="async">
-            <span class="card-floating-badge">Ocean & Marine</span>
+            <img src="images/tour packages/Education-City-Tour.webp" alt="Education City Tour Qatar Foundation" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">City &amp; Heritage</span>
           </div>
           <div class="luxury-card-body">
             <div class="card-social-row">
               <span class="card-rating-wrap">★ 4.9</span>
-              <div class="card-joined-wrap">
-                <div class="avatar-stack">
-                  <span class="avatar-dot">FB</span>
-                  <span class="avatar-dot">TL</span>
-                  <span class="avatar-dot">CW</span>
-                </div>
-                <span class="avatar-joined-text">+420 sailed</span>
-              </div>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
             </div>
-
             <div class="card-title-price-row">
-              <h3 class="card-title-text">55ft Luxury Yacht Cruise</h3>
+              <h3 class="card-title-text">Education City Tour (4 Hrs)</h3>
             </div>
-
-            <p class="card-desc-text">Sail along Doha’s iconic West Bay skyline on an executive private motor yacht with sundeck lounge, crystal swimming anchor stops, and white-glove catering.</p>
-
+            <p class="card-desc-text">Discover Qatar Foundation in Al Rayyan—universities, Qatar National Library, Mathaf Modern Art Museum, Al Shaqab Academy, and Oxygen Park.</p>
             <div class="card-specs-row">
-              <span>⏱ 3–4 Hours</span> • <span>🛥 55ft Yacht</span> • <span>📍 Doha Marina</span>
+              <span>📚 Qatar Library</span> • <span>🎨 Mathaf</span> • <span>📶 Wi-Fi</span>
             </div>
-
             <div class="card-booking-actions">
-              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%2C%20I%20want%20to%20charter%20the%2055ft%20Luxury%20Yacht" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Education%20City%20Tour%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
                 <span>WhatsApp</span>
               </a>
-              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%2055ft%20Luxury%20Yacht%20Cruise&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20chartering%20the%2055ft%20Luxury%20Yacht.%0A%0AThank%20you!" class="card-btn-mail" aria-label="Inquire via Email">
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Education%20City%20Tour%20(4%20Hrs)" class="card-btn-mail" aria-label="Inquire via Email">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 <span>Email</span>
               </a>
@@ -377,83 +343,30 @@
           </div>
         </div>
 
-        <!-- Card 4: Purple Island Mangrove Kayaking -->
-        <div class="luxury-card reveal" data-category="water">
+        <!-- Card 4: Kayaking Purple Island (5 Hrs) -->
+        <div class="luxury-card reveal" data-category="marine">
           <div class="luxury-card-media">
-            <img src="images/kayaker_adventure.jpg" alt="Purple Island Mangroves Kayaking Qatar" class="luxury-card-img" loading="lazy" decoding="async">
-            <span class="card-floating-badge">Eco & Marine</span>
-          </div>
-          <div class="luxury-card-body">
-            <div class="card-social-row">
-              <span class="card-rating-wrap">★ 4.8</span>
-              <div class="card-joined-wrap">
-                <div class="avatar-stack">
-                  <span class="avatar-dot">CH</span>
-                  <span class="avatar-dot">NT</span>
-                  <span class="avatar-dot">PO</span>
-                </div>
-                <span class="avatar-joined-text">+600 paddled</span>
-              </div>
-            </div>
-
-            <div class="card-title-price-row">
-              <h3 class="card-title-text">Purple Island Kayaking</h3>
-            </div>
-
-            <p class="card-desc-text">Paddle through Qatar’s ancient natural mangrove forests at Al Thakira. Encounter migratory pink flamingos, coastal heron flocks, and peaceful tidal channels.</p>
-
-            <div class="card-specs-row">
-              <span>⏱ 4 Hours</span> • <span>🛶 Single/Double</span> • <span>🦩 Flamingos</span>
-            </div>
-
-            <div class="card-booking-actions">
-              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%2C%20I%20want%20to%20book%20Purple%20Island%20Kayaking" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
-                <span>WhatsApp</span>
-              </a>
-              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Purple%20Island%20Kayaking&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Purple%20Island%20Kayaking.%0A%0AThank%20you!" class="card-btn-mail" aria-label="Inquire via Email">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                <span>Email</span>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 5: Sunrise Hot Air Balloon -->
-        <div class="luxury-card reveal delay-1" data-category="air">
-          <div class="luxury-card-media">
-            <img src="images/hot_air_balloon.jpg" alt="Sunrise Hot Air Balloon Flight" class="luxury-card-img" loading="lazy" decoding="async">
-            <span class="card-floating-badge">Air & Sky</span>
+            <img src="images/tour packages/kayaking-purple-island.webp" alt="Kayaking Purple Island Al Thakira Mangroves" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Marine &amp; Cruise</span>
           </div>
           <div class="luxury-card-body">
             <div class="card-social-row">
               <span class="card-rating-wrap">★ 4.9</span>
-              <div class="card-joined-wrap">
-                <div class="avatar-stack">
-                  <span class="avatar-dot">AL</span>
-                  <span class="avatar-dot">MK</span>
-                  <span class="avatar-dot">VS</span>
-                </div>
-                <span class="avatar-joined-text">+290 flown</span>
-              </div>
+              <span class="avatar-joined-text">⏱ 5 Hours</span>
             </div>
-
             <div class="card-title-price-row">
-              <h3 class="card-title-text">Sunrise Hot Air Balloon</h3>
+              <h3 class="card-title-text">Kayaking Purple Island (5 Hrs)</h3>
             </div>
-
-            <p class="card-desc-text">Float silently at 3,500 feet as the morning sun casts amber light over boundless sand oceans. Concludes with a champagne-style artisanal breakfast.</p>
-
+            <p class="card-desc-text">Paddle north of Doha through Al Thakira’s natural mangrove forest—suitable for all ages, offering serene coastal channels and an unforgettable sunset view.</p>
             <div class="card-specs-row">
-              <span>⏱ 4 Hours</span> • <span>🌅 3,500 Ft</span> • <span>🥐 Gourmet Breakfast</span>
+              <span>🛶 Kayaks</span> • <span>🌿 Al Thakira</span> • <span>🌅 Sunset</span>
             </div>
-
             <div class="card-booking-actions">
-              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%2C%20I%20want%20to%20book%20the%20Sunrise%20Hot%20Air%20Balloon" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20Kayaking%20Purple%20Island%20(5%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
                 <span>WhatsApp</span>
               </a>
-              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Sunrise%20Hot%20Air%20Balloon&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Sunrise%20Hot%20Air%20Balloon.%0A%0AThank%20you!" class="card-btn-mail" aria-label="Inquire via Email">
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Kayaking%20Purple%20Island%20(5%20Hrs)" class="card-btn-mail" aria-label="Inquire via Email">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 <span>Email</span>
               </a>
@@ -461,41 +374,30 @@
           </div>
         </div>
 
-        <!-- Card 6: VIP Bedouin Glamping -->
-        <div class="luxury-card reveal delay-2" data-category="land">
+        <!-- Card 5: Zekreet & Richard Serra Tour (5 Hrs) -->
+        <div class="luxury-card reveal delay-1" data-category="desert">
           <div class="luxury-card-media">
-            <img src="images/camping_mountains.jpg" alt="VIP Bedouin Desert Glamping" class="luxury-card-img" loading="lazy" decoding="async">
-            <span class="card-floating-badge">Overnight VIP</span>
+            <img src="images/tour packages/zakreet-and-richard-serra-tour.webp" alt="Zekreet and Richard Serra Tour" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Desert &amp; Coast</span>
           </div>
           <div class="luxury-card-body">
             <div class="card-social-row">
-              <span class="card-rating-wrap">★ 4.9</span>
-              <div class="card-joined-wrap">
-                <div class="avatar-stack">
-                  <span class="avatar-dot">OM</span>
-                  <span class="avatar-dot">KH</span>
-                  <span class="avatar-dot">AR</span>
-                </div>
-                <span class="avatar-joined-text">+310 camped</span>
-              </div>
+              <span class="card-rating-wrap">★ 5.0</span>
+              <span class="avatar-joined-text">⏱ 5 Hours</span>
             </div>
-
             <div class="card-title-price-row">
-              <h3 class="card-title-text">VIP Bedouin Glamping</h3>
+              <h3 class="card-title-text">Zekreet &amp; Richard Serra Tour (5 Hrs)</h3>
             </div>
-
-            <p class="card-desc-text">Rest under the celestial desert sky in a fully air-conditioned luxury tent with artisanal carpets, live campfire barbecue, and astronomy guidance.</p>
-
+            <p class="card-desc-text">Leisurely western semi-desert tour showcasing dramatic limestone rock formations, Richard Serra’s East-West/West-East monuments, and Zekreet beachside.</p>
             <div class="card-specs-row">
-              <span>⏱ 18 Hours</span> • <span>⛺ Luxury Tent</span> • <span>✨ Stargazing Bonfire</span>
+              <span>🗿 East-West</span> • <span>🪨 Zekreet</span> • <span>🚙 4x4</span>
             </div>
-
             <div class="card-booking-actions">
-              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%2C%20I%20want%20to%20book%20VIP%20Bedouin%20Glamping" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20Zekreet%20%26%20Richard%20Serra%20Tour%20(5%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
                 <span>WhatsApp</span>
               </a>
-              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20VIP%20Bedouin%20Glamping&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20VIP%20Bedouin%20Glamping.%0A%0AThank%20you!" class="card-btn-mail" aria-label="Inquire via Email">
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Zekreet%20%26%20Richard%20Serra%20Tour%20(5%20Hrs)" class="card-btn-mail" aria-label="Inquire via Email">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 <span>Email</span>
               </a>
@@ -503,41 +405,30 @@
           </div>
         </div>
 
-        <!-- Card 7: Arabian Coral Reef Scuba -->
-        <div class="luxury-card reveal" data-category="water">
+        <!-- Card 6: North Heritage Tour (6 Hrs) -->
+        <div class="luxury-card reveal delay-2" data-category="city">
           <div class="luxury-card-media">
-            <img src="images/scuba_coral_reef.jpg" alt="Arabian Coral Reef Scuba Diving Qatar" class="luxury-card-img" loading="lazy" decoding="async">
-            <span class="card-floating-badge">Ocean & Marine</span>
+            <img src="images/tour packages/North-Heritage-Tours-1000x600.webp" alt="North Heritage Tour Qatar Forts" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">City &amp; Heritage</span>
           </div>
           <div class="luxury-card-body">
             <div class="card-social-row">
               <span class="card-rating-wrap">★ 4.9</span>
-              <div class="card-joined-wrap">
-                <div class="avatar-stack">
-                  <span class="avatar-dot">FA</span>
-                  <span class="avatar-dot">NZ</span>
-                  <span class="avatar-dot">KA</span>
-                </div>
-                <span class="avatar-joined-text">+240 dived</span>
-              </div>
+              <span class="avatar-joined-text">⏱ 6 Hours</span>
             </div>
-
             <div class="card-title-price-row">
-              <h3 class="card-title-text">Arabian Coral Reef Scuba</h3>
+              <h3 class="card-title-text">North Heritage Tour (6 Hrs)</h3>
             </div>
-
-            <p class="card-desc-text">Dive into crystal turquoise Persian Gulf waters. Discover living coral reefs, sea turtle sanctuaries, and historic offshore shipwrecks with PADI masters.</p>
-
+            <p class="card-desc-text">Historical journey north visiting Zubara Fort, Al Thagab Fort, Al Rakayat Fort, Al Jassasiya rock carvings, Al Ruwais historic mosque, and sunset coffee stop.</p>
             <div class="card-specs-row">
-              <span>⏱ 4–5 Hours</span> • <span>🤿 PADI Masters</span> • <span>🐠 Coral Reefs</span>
+              <span>🏰 Historic Forts</span> • <span>🪨 Carvings</span> • <span>🌅 Sunset</span>
             </div>
-
             <div class="card-booking-actions">
-              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%2C%20I%20want%20to%20book%20the%20Arabian%20Coral%20Reef%20Scuba" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20North%20Heritage%20Tour%20(6%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
                 <span>WhatsApp</span>
               </a>
-              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Arabian%20Coral%20Reef%20Scuba&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Arabian%20Coral%20Reef%20Scuba.%0A%0AThank%20you!" class="card-btn-mail" aria-label="Inquire via Email">
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20North%20Heritage%20Tour%20(6%20Hrs)" class="card-btn-mail" aria-label="Inquire via Email">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 <span>Email</span>
               </a>
@@ -545,41 +436,61 @@
           </div>
         </div>
 
-        <!-- Card 8: Coastal Dune Paragliding -->
-        <div class="luxury-card reveal delay-1" data-category="air">
+        <!-- Card 7: Overnight Camping in the Desert (8 Hrs) -->
+        <div class="luxury-card reveal" data-category="desert">
           <div class="luxury-card-media">
-            <img src="images/paraglider_mountain.jpg" alt="Coastal Dune Paragliding Qatar" class="luxury-card-img" loading="lazy" decoding="async">
-            <span class="card-floating-badge">Air & Sky</span>
+            <img src="images/tour packages/overnight-desert-camping-1000x600.webp" alt="Overnight Camping in the Desert Qatar" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Desert &amp; Coast</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 5.0</span>
+              <span class="avatar-joined-text">⏱ 8 Hrs / Overnight</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Overnight Camping in the Desert</h3>
+            </div>
+            <p class="card-desc-text">Dune bashing to the Inland Sea border followed by an overnight stay in an air-conditioned 5-star desert camp with meals and optional camel and quad experiences.</p>
+            <div class="card-specs-row">
+              <span>⛺ 5-Star Camp</span> • <span>🍽 Meals</span> • <span>🏜 Inland Sea</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20Overnight%20Camping%20in%20the%20Desert" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Overnight%20Camping%20in%20the%20Desert" class="card-btn-mail" aria-label="Inquire via Email">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8: Dhow Boat & Yacht Trip (1 Hr) -->
+        <div class="luxury-card reveal delay-1" data-category="marine">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/dubai-dhow-cruise-3-1000x600-yatch-trip.webp" alt="Dhow Boat and Yacht Trip Doha Skyline" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Marine &amp; Cruise</span>
           </div>
           <div class="luxury-card-body">
             <div class="card-social-row">
               <span class="card-rating-wrap">★ 4.9</span>
-              <div class="card-joined-wrap">
-                <div class="avatar-stack">
-                  <span class="avatar-dot">RD</span>
-                  <span class="avatar-dot">SA</span>
-                  <span class="avatar-dot">LY</span>
-                </div>
-                <span class="avatar-joined-text">+340 soared</span>
-              </div>
+              <span class="avatar-joined-text">⏱ 1 Hour</span>
             </div>
-
             <div class="card-title-price-row">
-              <h3 class="card-title-text">Coastal Dune Paragliding</h3>
+              <h3 class="card-title-text">Dhow Boat &amp; Yacht Trip (1 Hr)</h3>
             </div>
-
-            <p class="card-desc-text">Catch warm desert sea thermals above Sealine’s golden sand dunes. Enjoy weightless panoramic tandem soaring along the Persian Gulf coastline.</p>
-
+            <p class="card-desc-text">Experience Qatar’s seafaring heritage cruising the open Gulf waters in a traditional wooden Dhow with panoramic views of Doha’s spectacular skyline.</p>
             <div class="card-specs-row">
-              <span>⏱ 2–3 Hours</span> • <span>🪂 Tandem Soar</span> • <span>📍 Sealine Dunes</span>
+              <span>⛵ Wooden Dhow</span> • <span>🌆 Skyline View</span> • <span>📶 Wi-Fi</span>
             </div>
-
             <div class="card-booking-actions">
-              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%2C%20I%20want%20to%20book%20Coastal%20Dune%20Paragliding" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20Dhow%20Boat%20%26%20Yacht%20Trip%20(1%20Hr)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp" aria-label="Book via WhatsApp">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
                 <span>WhatsApp</span>
               </a>
-              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Coastal%20Dune%20Paragliding&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20Coastal%20Dune%20Paragliding.%0A%0AThank%20you!" class="card-btn-mail" aria-label="Inquire via Email">
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Dhow%20Boat%20%26%20Yacht%20Trip%20(1%20Hr)" class="card-btn-mail" aria-label="Inquire via Email">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                 <span>Email</span>
               </a>
@@ -591,62 +502,62 @@
     </section>
 
     <!-- =========================================================================
-         5. THE QATAR SIGNATURE TRILOGY (Large Split Luxury Panels)
+         5. THE QATAR SIGNATURE EXPERIENCES (Large Split Luxury Panels)
          ========================================================================= -->
     <section class="luxury-section" id="signatures">
       <div class="section-head-editorial reveal">
         <div>
           <span class="section-tag-caps">🇶🇦 Flagship Signatures</span>
-          <h2 class="section-title-large">The Qatar Master Trilogy</h2>
-          <p class="section-desc-lead">Our most sought-after private experiences, refined over 25 years of desert navigation.</p>
+          <h2 class="section-title-large">Qatar Signature Journeys</h2>
+          <p class="section-desc-lead">Our most requested full-day tours across Doha’s cultural heart and the Arabian desert.</p>
         </div>
       </div>
 
       <div class="signature-panels-stack">
 
-        <!-- Trilogy 1: Khor Al Adaid Inland Sea -->
+        <!-- Signature 1: Desert Safari (8 Hrs) -->
         <div class="signature-panel reveal">
           <div class="signature-panel-visual">
-            <img src="images/qatar_desert_safari.jpg" alt="Khor Al Adaid UNESCO Inland Sea Safari" loading="lazy" decoding="async">
+            <img src="images/tour packages/dessert-safari-4hr-1000x600.webp" alt="Khor Al Adaid Inland Sea Desert Safari" loading="lazy" decoding="async">
           </div>
           <div class="signature-panel-content">
-            <span class="signature-badge">UNESCO Natural Reserve</span>
-            <h3 class="signature-title">Khor Al Adaid Inland Sea Safari</h3>
+            <span class="signature-badge">Inland Sea Adventure</span>
+            <h3 class="signature-title">Desert Safari (4 &amp; 8 Hrs)</h3>
             <p class="signature-desc">
-              One of the only two locations on the planet where deep sea water floods into high desert dunes. Journey with master desert captains across heart-pounding 50-meter slipfaces before arriving at pristine turquoise tidal lagoons.
+              Experience the exhilaration of driving over sand dunes to the Inland Sea—the natural water border between Qatar and Saudi Arabia—paired with sunset views or a 5-star desert camp stop.
             </p>
             <ul class="signature-features-list">
-              <li>Private High-Performance V8 Land Cruiser Chauffeur</li>
-              <li>Exclusive Dune Crest Sunset Pause & Sandboarding</li>
-              <li>Traditional Arabic Qahwa, Dates & Bedouin Beachfront Camp</li>
+              <li>Air-conditioned 4x4 transport &amp; licensed English-speaking guide</li>
+              <li>Mineral water, tea/coffee, light snacks &amp; onboard Wi-Fi</li>
+              <li>Optional camel riding, quad biking, falcon handling &amp; sandboarding</li>
             </ul>
             <div class="signature-actions-row">
-              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%2C%20I%20want%20to%20book%20the%20Inland%20Sea%20Trilogy%20Tour" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Book Private Safari ↗</a>
-              <a href="adventures.html" class="btn-pill-glass">Details</a>
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Desert%20Safari" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Book Desert Safari ↗</a>
+              <a href="packages.html" class="btn-pill-glass">View All 21 Packages</a>
             </div>
           </div>
         </div>
 
-        <!-- Trilogy 2: 55ft Luxury Yacht Charter -->
+        <!-- Signature 2: Doha City Tour (8 Hrs) -->
         <div class="signature-panel reversed reveal delay-1">
           <div class="signature-panel-content">
-            <span class="signature-badge">Arabian Gulf Maritime</span>
-            <h3 class="signature-title">Private Doha Skyline Yacht Charter</h3>
+            <span class="signature-badge">Full-Day Doha</span>
+            <h3 class="signature-title">Doha City Tour (4 &amp; 8 Hrs)</h3>
             <p class="signature-desc">
-              Embark on an executive yacht cruise departing from Doha’s prestigious Marina. Marvel at the illuminated West Bay skyline, swim in tranquil coastal waters around Safliya Island, and enjoy bespoke Qatari gourmet hospitality.
+              Explore Qatar’s dynamic capital from historic Souq Waqif and the National Museum to Katara Cultural Village, The Pearl, Corniche, and iconic FIFA World Cup stadium exteriors.
             </p>
             <ul class="signature-features-list">
-              <li>55ft Triple-Deck Motor Yacht with Master Cabin & Sundeck</li>
-              <li>Dedicated Captain, Steward Service & Gourmet Refreshments</li>
-              <li>Optional Jet Ski & SeaBob Marine Adrenaline Add-ons</li>
+              <li>Flexible 4-hour and 8-hour guided itineraries</li>
+              <li>Private comfortable transport with onboard Wi-Fi &amp; refreshments</li>
+              <li>Custom cultural stops curated to your schedule</li>
             </ul>
             <div class="signature-actions-row">
-              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%2C%20inquire%20about%20Private%20Yacht%20Charter" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Charter Yacht ↗</a>
-              <a href="adventures.html" class="btn-pill-glass">Details</a>
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Doha%20City%20Tour" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Book City Tour ↗</a>
+              <a href="packages.html" class="btn-pill-glass">View All 21 Packages</a>
             </div>
           </div>
           <div class="signature-panel-visual">
-            <img src="images/qatar_luxury_yacht.jpg" alt="Doha Skyline Private Yacht Charter" loading="lazy" decoding="async">
+            <img src="images/tour packages/Doha-City-Tour-8Hrs-.webp" alt="Doha City Tour Skyline and Corniche" loading="lazy" decoding="async">
           </div>
         </div>
 
@@ -654,96 +565,94 @@
     </section>
 
     <!-- =========================================================================
-         6. INTERACTIVE 15,000 FT SKYDIVING SHOWCASE
+         6. INTERACTIVE TOUR DURATION EXPLORER
          ========================================================================= -->
-    <section class="luxury-section" id="skydiving">
+    <section class="luxury-section" id="tour-explorer">
       <div class="skydive-interactive-card reveal">
         <div class="skydive-selector-header">
-          <span class="section-tag-caps">🪂 The Ultimate Adrenaline</span>
-          <h2 class="section-title-large">15,000 Ft Dropzone Explorer</h2>
-          <p class="section-desc-lead" style="margin: 12px auto 0;">Select your jump altitude to calculate freefall terminal velocity and coastline perspective.</p>
+          <span class="section-tag-caps">✦ Plan By Schedule</span>
+          <h2 class="section-title-large">Qatar Tour Package Explorer</h2>
+          <p class="section-desc-lead" style="margin: 12px auto 0;">Compare half-day city highlights, coastal heritage routes, and full-day or overnight desert adventures.</p>
         </div>
 
-        <!-- Interactive Altitude Buttons -->
         <div class="altitude-pills-selector">
-          <button class="altitude-pill-btn" data-height="12,000 Ft" data-freefall="45 Sec" data-speed="195 km/h" data-dropzone="Coastline View">12,000 Ft (Intro Drop)</button>
-          <button class="altitude-pill-btn" data-height="14,000 Ft" data-freefall="55 Sec" data-speed="210 km/h" data-dropzone="Dune Horizon">14,000 Ft (Standard Drop)</button>
-          <button class="altitude-pill-btn active" data-height="15,000 Ft" data-freefall="60+ Sec" data-speed="220 km/h" data-dropzone="Khor Al Adaid Coast">15,000 Ft (Flagship Drop)</button>
+          <button class="altitude-pill-btn" data-height="4 Hours" data-freefall="City &amp; Culture" data-speed="Guide &amp; Wi-Fi" data-dropzone="Doha / Al Rayyan">4 Hrs (City &amp; Desert)</button>
+          <button class="altitude-pill-btn" data-height="5–6 Hours" data-freefall="Heritage &amp; Coast" data-speed="4x4 / Kayak" data-dropzone="North &amp; Zekreet">5–6 Hrs (Coast &amp; Forts)</button>
+          <button class="altitude-pill-btn active" data-height="8 Hours" data-freefall="Full-Day &amp; Camp" data-speed="5-Star Camp" data-dropzone="Doha &amp; Inland Sea">8 Hrs (Full Day &amp; Camp)</button>
         </div>
 
-        <!-- Dashboard Stats -->
         <div class="skydive-stats-dashboard">
           <div class="skydive-stat-box">
-            <span class="skydive-stat-num" id="skydiveStatAltitude">15,000 Ft</span>
-            <span class="skydive-stat-label">Exit Altitude</span>
+            <span class="skydive-stat-num" id="skydiveStatAltitude">8 Hours</span>
+            <span class="skydive-stat-label">Tour Duration</span>
           </div>
           <div class="skydive-stat-box">
-            <span class="skydive-stat-num" id="skydiveStatFreefall">60+ Sec</span>
-            <span class="skydive-stat-label">Pure Freefall</span>
+            <span class="skydive-stat-num" id="skydiveStatFreefall" style="font-size: 1.6rem; padding-top: 8px;">Full-Day &amp; Camp</span>
+            <span class="skydive-stat-label">Experience Tier</span>
           </div>
           <div class="skydive-stat-box">
-            <span class="skydive-stat-num" id="skydiveStatSpeed">220 km/h</span>
-            <span class="skydive-stat-label">Terminal Velocity</span>
+            <span class="skydive-stat-num" id="skydiveStatSpeed" style="font-size: 1.6rem; padding-top: 8px;">5-Star Camp</span>
+            <span class="skydive-stat-label">Highlight</span>
           </div>
           <div class="skydive-stat-box">
-            <span class="skydive-stat-num" id="skydiveStatDropzone" style="font-size: 1.6rem; padding-top: 8px;">Khor Al Adaid</span>
-            <span class="skydive-stat-label">Dropzone Location</span>
+            <span class="skydive-stat-num" id="skydiveStatDropzone" style="font-size: 1.6rem; padding-top: 8px;">Doha &amp; Inland Sea</span>
+            <span class="skydive-stat-label">Featured Region</span>
           </div>
         </div>
 
         <div style="text-align: center; margin-top: 36px;">
-          <a href="skydiving.html" class="btn-pill-cyan">Explore Complete Skydiving Packages ↗</a>
+          <a href="packages.html" class="btn-pill-cyan">Explore All 21 Tour Packages ↗</a>
         </div>
       </div>
     </section>
 
     <!-- =========================================================================
-         7. PANORAMIC DESTINATIONS PORTAL
+         7. QATAR REGIONS PORTAL
          ========================================================================= -->
     <section class="luxury-section" id="destinations">
       <div class="section-head-editorial reveal">
         <div>
-          <span class="section-tag-caps">🌍 Iconic Terrains</span>
-          <h2 class="section-title-large">Adventures by Destination</h2>
-          <p class="section-desc-lead">From Qatar’s turquoise Arabian Gulf to Switzerland’s Jungfrau peaks and New Zealand’s glacial lakes.</p>
+          <span class="section-tag-caps">🌍 Discover Qatar</span>
+          <h2 class="section-title-large">Explore Qatar by Region</h2>
+          <p class="section-desc-lead">From the Inland Sea dunes in the south to UNESCO heritage forts in the north and Serra sculptures in the west.</p>
         </div>
-        <a href="destinations.html" class="btn-pill-glass">Explore All Regions <span class="arrow">↗</span></a>
+        <a href="packages.html" class="btn-pill-glass">All Tour Packages <span class="arrow">↗</span></a>
       </div>
 
       <div class="destinations-panoramic-grid">
 
         <div class="panoramic-card reveal">
-          <img src="images/qatar_desert_safari.jpg" alt="Khor Al Adaid Qatar" class="panoramic-card-bg" loading="lazy" decoding="async">
+          <img src="images/tour packages/dessert-safari-4hr-1000x600.webp" alt="Khor Al Adaid Inland Sea Qatar" class="panoramic-card-bg" loading="lazy" decoding="async">
           <div class="panoramic-card-overlay">
-            <span class="panoramic-top-tag">State of Qatar</span>
+            <span class="panoramic-top-tag">South Qatar</span>
             <div>
-              <h3 class="panoramic-title">Khor Al Adaid</h3>
-              <p class="panoramic-desc">UNESCO Inland Sea where dramatic 50m dunes plunge directly into the azure sea.</p>
-              <a href="destinations.html" class="btn-pill-glass" style="padding: 8px 18px; font-size: 0.8rem;">Explore ↗</a>
+              <h3 class="panoramic-title">Inland Sea &amp; Desert</h3>
+              <p class="panoramic-desc">4-hour, 8-hour, and overnight desert camp adventures overlooking the Khor Al Adaid border.</p>
+              <a href="packages.html" class="btn-pill-glass" style="padding: 8px 18px; font-size: 0.8rem;">View Packages ↗</a>
             </div>
           </div>
         </div>
 
         <div class="panoramic-card reveal delay-1">
-          <img src="images/skydive_interlaken.jpg" alt="Swiss Alps Interlaken" class="panoramic-card-bg" loading="lazy" decoding="async">
+          <img src="images/tour packages/zakreet-and-richard-serra-tour.webp" alt="Zekreet and Richard Serra Sculptures" class="panoramic-card-bg" loading="lazy" decoding="async">
           <div class="panoramic-card-overlay">
-            <span class="panoramic-top-tag">Switzerland</span>
+            <span class="panoramic-top-tag">West Coast</span>
             <div>
-              <h3 class="panoramic-title">Swiss Alps Jungfrau</h3>
-              <p class="panoramic-desc">Dramatic alpine peaks, Eiger glaciers, and Lake Brienz skydiving dropzones.</p>
-              <a href="destinations.html" class="btn-pill-glass" style="padding: 8px 18px; font-size: 0.8rem;">Explore ↗</a>
+              <h3 class="panoramic-title">Zekreet &amp; Richard Serra</h3>
+              <p class="panoramic-desc">Limestone rock formations, coastal cliffs, and monumental East-West/West-East steel installations.</p>
+              <a href="packages.html" class="btn-pill-glass" style="padding: 8px 18px; font-size: 0.8rem;">View Packages ↗</a>
             </div>
           </div>
         </div>
 
         <div class="panoramic-card reveal delay-2">
-          <img src="images/skydive_queenstown.jpg" alt="Queenstown New Zealand" class="panoramic-card-bg" loading="lazy" decoding="async">
+          <img src="images/tour packages/Doha-Private-North-Qatar-Tour_-Mangroves-Island-Al-Zubarah-Fort-1000x600.webp" alt="North of Qatar Al Zubara Fort and Al Thakira" class="panoramic-card-bg" loading="lazy" decoding="async">
           <div class="panoramic-card-overlay">
-            <span class="panoramic-top-tag">New Zealand</span>
+            <span class="panoramic-top-tag">North Qatar</span>
             <div>
-              <h3 class="panoramic-title">Lake Wakatipu</h3>
-              <p class="panoramic-desc">The adventure capital of the Southern Hemisphere with jagged fjord backdrops.</p>
-              <a href="destinations.html" class="btn-pill-glass" style="padding: 8px 18px; font-size: 0.8rem;">Explore ↗</a>
+              <h3 class="panoramic-title">Al Zubara &amp; Mangroves</h3>
+              <p class="panoramic-desc">UNESCO heritage forts, rock carvings, Purple Island kayaking, and Al Khor fishing heritage.</p>
+              <a href="packages.html" class="btn-pill-glass" style="padding: 8px 18px; font-size: 0.8rem;">View Packages ↗</a>
             </div>
           </div>
         </div>
@@ -794,9 +703,9 @@
     <section class="luxury-section">
       <div class="section-head-editorial reveal">
         <div>
-          <span class="section-tag-caps">★ Guest Perspectives</span>
-          <h2 class="section-title-large">Unfiltered Experiences</h2>
-          <p class="section-desc-lead">Reflections from global travelers and VIPs who explored Qatar with Oxford Adventure.</p>
+          <span class="section-tag-caps">★ Client Reviews</span>
+          <h2 class="section-title-large">Our Client Says!</h2>
+          <p class="section-desc-lead">Trusted feedback from guests, event coordinators, and corporate partners across Qatar.</p>
         </div>
       </div>
 
@@ -805,13 +714,13 @@
         <div class="testi-card-glass">
           <div>
             <div class="testi-stars-row">★★★★★</div>
-            <p class="testi-quote-text">“The Inland Sea desert safari was the absolute pinnacle of our Middle East journey. Our captain negotiated the towering sand dunes with effortless mastery. The sunset where dunes kiss the sea is etched into our memories forever.”</p>
+            <p class="testi-quote-text">“They handled transportation for over 150 conference attendees flawlessly. Every vehicle arrived on time, and the coordination was outstanding.”</p>
           </div>
           <div class="testi-guest-meta">
-            <div class="guest-avatar-badge">ES</div>
+            <div class="guest-avatar-badge">EC</div>
             <div>
-              <div class="guest-name-text">Emma Sterling</div>
-              <div class="guest-tour-text">London, UK • Inland Sea Safari</div>
+              <div class="guest-name-text">Event Coordinator</div>
+              <div class="guest-tour-text">Guest</div>
             </div>
           </div>
         </div>
@@ -819,13 +728,13 @@
         <div class="testi-card-glass">
           <div>
             <div class="testi-stars-row">★★★★★</div>
-            <p class="testi-quote-text">“Jumping from 15,000 feet over Khor Al Adaid was pure euphoria! The USPA instructors are world-class, calm, and inspiring. The 4K cinematic video package they produced looked straight out of a Hollywood movie.”</p>
+            <p class="testi-quote-text">“The luxury SUV was immaculate, and our chauffeur was courteous and knowledgeable. It made our business trip effortless and comfortable.”</p>
           </div>
           <div class="testi-guest-meta">
-            <div class="guest-avatar-badge">MA</div>
+            <div class="guest-avatar-badge">AK</div>
             <div>
-              <div class="guest-name-text">Mohammed Al-Kuwari</div>
-              <div class="guest-tour-text">Doha, Qatar • 15,000 Ft Tandem Drop</div>
+              <div class="guest-name-text">Ahmed K</div>
+              <div class="guest-tour-text">Guest</div>
             </div>
           </div>
         </div>
@@ -833,13 +742,27 @@
         <div class="testi-card-glass">
           <div>
             <div class="testi-stars-row">★★★★★</div>
-            <p class="testi-quote-text">“Our private yacht charter through Doha Bay was executed with immaculate perfection. Attentive crew, pristine yacht condition, and swimming in warm azure waters while looking back at the West Bay skyline. Unrivaled hospitality.”</p>
+            <p class="testi-quote-text">“We’ve partnered with them for executive transportation for over a year. Their punctuality, professionalism, and premium fleet consistently exceed our expectations.”</p>
           </div>
           <div class="testi-guest-meta">
-            <div class="guest-avatar-badge">DL</div>
+            <div class="guest-avatar-badge">SM</div>
             <div>
-              <div class="guest-name-text">David Laurent</div>
-              <div class="guest-tour-text">Paris, France • Luxury Yacht Cruise</div>
+              <div class="guest-name-text">Sarah M</div>
+              <div class="guest-tour-text">Customer</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card-glass">
+          <div>
+            <div class="testi-stars-row">★★★★★</div>
+            <p class="testi-quote-text">“Our chauffeur arrived early, assisted with our luggage, and ensured a smooth journey from the airport to our hotel. Truly professional.”</p>
+          </div>
+          <div class="testi-guest-meta">
+            <div class="guest-avatar-badge">JR</div>
+            <div>
+              <div class="guest-name-text">James R</div>
+              <div class="guest-tour-text">Guest</div>
             </div>
           </div>
         </div>
@@ -886,14 +809,19 @@
           </div>
 
           <div class="form-group-field">
-            <label class="form-field-label" for="bookingAdventure">Desired Adventure</label>
+            <label class="form-field-label" for="bookingAdventure">Desired Package</label>
             <select id="bookingAdventure" class="form-select-element">
-              <option value="Inland Sea 4x4 Dune Bashing">Inland Sea 4x4 Dune Bashing</option>
-              <option value="15,000 Ft Tandem Skydiving">15,000 Ft Tandem Skydiving</option>
-              <option value="Private 55ft Luxury Yacht Charter">Private 55ft Luxury Yacht Charter</option>
-              <option value="Purple Island Mangrove Kayaking">Purple Island Mangrove Kayaking</option>
-              <option value="Sunrise Hot Air Balloon">Sunrise Hot Air Balloon</option>
-              <option value="VIP Bedouin Desert Glamping">VIP Bedouin Desert Glamping</option>
+              <option value="Doha City Tour (4 Hrs)">Doha City Tour (4 Hrs)</option>
+              <option value="Doha City Tour (8 Hrs)">Doha City Tour (8 Hrs)</option>
+              <option value="Desert Safari (4 Hrs)">Desert Safari (4 Hrs)</option>
+              <option value="Desert Safari (8 Hrs)">Desert Safari (8 Hrs)</option>
+              <option value="Overnight Camping in the Desert (8 Hrs)">Overnight Camping in the Desert (8 Hrs)</option>
+              <option value="Education City Tour (4 Hrs)">Education City Tour (4 Hrs)</option>
+              <option value="Zekreet & Richard Serra Tour (5 Hrs)">Zekreet &amp; Richard Serra Tour (5 Hrs)</option>
+              <option value="Kayaking Purple Island (5 Hrs)">Kayaking Purple Island (5 Hrs)</option>
+              <option value="North Heritage Tour (6 Hrs)">North Heritage Tour (6 Hrs)</option>
+              <option value="Dhow Boat & Yacht Trip (1 Hr)">Dhow Boat &amp; Yacht Trip (1 Hr)</option>
+              <option value="Chauffeur / Airport Transportation">Chauffeur / Airport Transportation</option>
             </select>
           </div>
 
@@ -920,6 +848,126 @@
         </form>
       </div>
     </section>
+
+    <!-- =========================================================================
+         11. GENERAL FAQS ACCORDION
+         ========================================================================= -->
+    <section class="luxury-section" id="faqs" style="padding-top: 0;">
+      <div class="faq-section-wrap reveal">
+        <h2 class="faq-heading">General FAQs</h2>
+        <div class="faq-accordion-list">
+
+          <div class="faq-item open">
+            <button type="button" class="faq-question-btn" aria-expanded="true">
+              <span>1 - Can I book transportation for weddings or events?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Certainly. We offer dedicated transportation services for weddings, conferences, exhibitions, corporate events, and VIP guests.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>2 - How can I make a booking?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                You can book by phone, email, WhatsApp, or through our online booking form. Our team will confirm your reservation promptly.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>3 - Can I reserve vehicles for large groups?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. Our fleet includes vans, minibuses, and luxury coaches suitable for groups of all sizes.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>4 - Do you provide transportation for sightseeing tours?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. We offer private city tours, sightseeing transportation, and customized tourist transportation across Qatar.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>5 - Are your vehicles insured and regularly maintained?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. Every vehicle in our fleet undergoes regular maintenance, safety inspections, and is fully insured for your peace of mind.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>6 - Do you provide airport transfers 24/7?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. Our airport transfer services operate 24 hours a day, ensuring timely pickups and drop-offs regardless of your flight schedule.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>7 - Can I book a chauffeur by the hour?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Absolutely. We offer flexible hourly, half-day, and full-day chauffeur services to suit your travel requirements.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>8 - Are your chauffeurs professionally trained?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. All our chauffeurs are licensed, experienced, professionally trained, and committed to delivering exceptional customer service.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>9 - Do you offer transportation for corporate clients?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. We provide customized corporate transportation solutions, including employee transport, executive travel, long-term contracts, and business event transportation.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- =========================================================================
@@ -938,7 +986,7 @@
             </div>
           </div>
           <p class="footer-desc-text">
-            Oxford Adventure Tourism W.L.L. is Doha’s premier luxury adventure operator. Licensed by Qatar Tourism, delivering extraordinary desert safaris, 15,000 ft skydiving, and private yacht charters.
+            Oxford Adventure Tourism W.L.L. is Doha’s premier luxury adventure and transportation operator. Licensed by Qatar Tourism, delivering curated city tours, desert safaris, heritage journeys, and chauffeur mobility.
           </p>
           <button class="footer-replay-btn" id="replayIntroBtn" type="button">
             🎬 Replay Opening Animation
@@ -949,23 +997,22 @@
           <h4 class="footer-col-header">Navigation</h4>
           <ul class="footer-nav-links-list">
             <li><a href="index.html">Home</a></li>
-            <li><a href="adventures.html">All Adventures</a></li>
-            <li><a href="destinations.html">Destinations</a></li>
-            <li><a href="skydiving.html">15,000 Ft Skydiving</a></li>
+            <li><a href="packages.html">Tour Packages</a></li>
+            <li><a href="services.html">Transportation Services</a></li>
             <li><a href="about.html">About Our Fleet</a></li>
             <li><a href="contact.html">Concierge Desk</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-col-header">Signatures</h4>
+          <h4 class="footer-col-header">Popular Packages</h4>
           <ul class="footer-nav-links-list">
-            <li><a href="adventures.html">Inland Sea Safari</a></li>
-            <li><a href="skydiving.html">Arabian Gulf Skydive</a></li>
-            <li><a href="adventures.html">Private Yacht Cruise</a></li>
-            <li><a href="adventures.html">Purple Island Kayaks</a></li>
-            <li><a href="adventures.html">Sunrise Ballooning</a></li>
-            <li><a href="adventures.html">Bedouin Glamping</a></li>
+            <li><a href="packages.html">Doha City Tour (4 / 8 Hrs)</a></li>
+            <li><a href="packages.html">Desert Safari (4 / 8 Hrs)</a></li>
+            <li><a href="packages.html">Zekreet &amp; Richard Serra</a></li>
+            <li><a href="packages.html">Kayaking Purple Island</a></li>
+            <li><a href="packages.html">North Heritage Tour</a></li>
+            <li><a href="services.html">Chauffeur &amp; Airport</a></li>
           </ul>
         </div>
 

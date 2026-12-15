@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transportation Services — Oxford Adventure Tourism Qatar</title>
+  <link rel="icon" type="image/x-icon" href="images/Vector-Smart-Object.png">
+  <meta name="description" content="Professional transportation solutions in Qatar: chauffeur services, 24/7 airport transfers, luxury sedans and SUVs, corporate mobility, fleet services, tourist and event transportation.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Watermark Texture (Subtle Opacity) -->
+  <div class="site-bg-overlay" aria-hidden="true"></div>
+
+  <!-- Background Aeroplane Following Mouse Pointer (Medium Size) -->
+  <div class="bg-mouse-aeroplane" id="bgMouseAeroplane" aria-hidden="true">
+    <svg class="bg-plane-svg" viewBox="0 0 48 48" width="52" height="52">
+      <!-- Luxury Gold Jet Silhouette matching Oxford Logo -->
+      <path d="M24 2 C24.8 2 25.5 2.8 25.5 3.8 L25.5 16 L42 25.5 C43 26.1 43 27.2 42 27.5 L25.5 24 L25.5 36 L31.5 40.5 C32 41 31.8 41.8 31 42 L24.5 40.5 L18 42 C17.2 41.8 17 41 17.5 40.5 L23.5 36 L23.5 24 L7 27.5 C6 27.2 6 26.1 7 25.5 L23.5 16 L23.5 3.8 C23.5 2.8 24.2 2 24 2 Z"
+            fill="#C1933E" stroke="#E5BB63" stroke-width="0.8" />
+    </svg>
+    <div class="bg-plane-glow"></div>
+  </div>
+
+  <!-- Top Scroll Progress Line -->
+  <div class="scroll-progress-line" id="scrollProgressLine"></div>
+
+  <!-- Sticky Glass Navbar -->
+  <header class="main-glass-header">
+    <div class="header-glass-container">
+      <a href="index.html" class="header-brand" aria-label="Oxford Adventure Home">
+        <div class="logo-glass-frame">
+          <img src="images/Vector-Smart-Object.png" alt="Oxford Adventure Tourism" width="48" height="48">
+        </div>
+      </a>
+
+      <nav class="header-nav-links" id="headerNavLinks">
+        <a href="index.html" class="nav-item-link">Home</a>
+        <a href="packages.html" class="nav-item-link">Tour Packages</a>
+        <a href="services.html" class="nav-item-link active">Services</a>
+        <a href="about.html" class="nav-item-link">About Us</a>
+        <a href="contact.html" class="nav-item-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20book%20a%20transportation%20service"
+           target="_blank" rel="noopener noreferrer" class="btn-pill-solid">
+          <span>Book Chauffeur Concierge</span>
+        </a>
+        <button class="mobile-toggle-btn" id="mobileMenuToggle" aria-label="Toggle Navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero Banner -->
+    <section class="page-hero-banner services-hero-open">
+      <div class="banner-visual-bg services-hero-slideshow" id="servicesHeroSlideshow">
+        <img src="images/service_luxury_sedan.webp" alt="Luxury Transportation Sedans and SUVs" class="banner-visual-img hero-slide-img active">
+        <img src="images/service_chauffeur.webp" alt="Professional Chauffeur Services" class="banner-visual-img hero-slide-img">
+        <img src="images/service_airport_transfer.webp" alt="24/7 Airport Transportation" class="banner-visual-img hero-slide-img">
+        <img src="images/service_corporate_travel.webp" alt="Corporate Executive Transportation" class="banner-visual-img hero-slide-img">
+        <img src="images/service_fleet_van.webp" alt="Multi-Vehicle Fleet Services" class="banner-visual-img hero-slide-img">
+        <img src="images/service_tourist_doha.webp" alt="Tourist Transportation Across Qatar" class="banner-visual-img hero-slide-img">
+        <img src="images/service_event_vip.webp" alt="VIP Event Transportation" class="banner-visual-img hero-slide-img">
+        <div class="cinematic-vignette-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-ocean-container hero-layout-right-up-left-down">
+        <h1 class="hero-editorial-title">
+          <span class="hero-title-eyebrow">🚘 Services</span>
+          <span class="hero-title-main">Transportation</span>
+          <span class="hero-title-sub">Solutions for Every Journey</span>
+        </h1>
+
+        <div class="hero-editorial-aside">
+          <p class="hero-editorial-caption">
+            Whether you’re an executive, tourist, corporate client, or event organizer, we provide premium transportation services tailored to your travel needs.
+          </p>
+          <a href="#services-list" class="btn-pill-glass">
+            <span>Explore our services</span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Organic Animated Fluid Ocean Waves Transition -->
+      <div class="organic-dune-divider" aria-hidden="true">
+        <svg class="editorial-waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+          <defs>
+            <path id="gentle-wave-services" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+          </defs>
+          <g class="wave-parallax">
+            <use xlink:href="#gentle-wave-services" x="48" y="2" fill="#FFFFFF" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Services Showcase -->
+    <section class="luxury-section" id="services-list">
+      <div class="section-head-editorial reveal">
+        <div>
+          <span class="section-tag-caps">✦ Services</span>
+          <h2 class="section-title-large">Professional Transportation Solutions for Every Journey</h2>
+          <p class="section-desc-lead">Whether you’re an executive, tourist, corporate client, or event organizer, we provide premium transportation services tailored to your travel needs.</p>
+        </div>
+      </div>
+
+      <div class="services-panels-stack">
+
+        <!-- 1. Chauffeur Services -->
+        <div class="service-split-row service-scroll-panel" id="chauffeur-services">
+          <div class="service-split-visual">
+            <img src="images/service_chauffeur.webp" alt="Professional Chauffeur Services in Qatar" loading="lazy" decoding="async">
+          </div>
+          <div class="service-split-content">
+            <span class="signature-badge">Private Chauffeur</span>
+            <h3 class="service-split-title">Chauffeur Services</h3>
+            <p class="service-split-desc">
+              Travel with confidence through our professional chauffeur services designed for business executives, VIP guests, tourists, and everyday travelers. Whether you need transportation for a few hours or an entire day, our experienced chauffeurs ensure every journey is comfortable, safe, and punctual.
+            </p>
+            <div class="signature-actions-row">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20book%20Chauffeur%20Services" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Book Chauffeur ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Airport Transportation -->
+        <div class="service-split-row reversed service-scroll-panel" id="airport-transportation">
+          <div class="service-split-content">
+            <span class="signature-badge">24/7 Transfers</span>
+            <h3 class="service-split-title">Airport Transportation</h3>
+            <p class="service-split-desc">
+              Enjoy seamless airport transfers with reliable pick-up and drop-off services available around the clock. Our chauffeurs monitor flight schedules to provide timely arrivals, ensuring a smooth and stress-free travel experience from the airport to your destination.
+            </p>
+            <div class="signature-actions-row">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20book%20Airport%20Transportation" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Book Transfer ↗</a>
+            </div>
+          </div>
+          <div class="service-split-visual">
+            <img src="images/service_airport_transfer.webp" alt="Seamless Airport Pick-up and Drop-off Chauffeur" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <!-- 3. Luxury Transportation -->
+        <div class="service-split-row service-scroll-panel" id="luxury-transportation">
+          <div class="service-split-visual">
+            <img src="images/service_luxury_sedan.webp" alt="Luxury Sedans and SUVs Fleet in Doha" loading="lazy" decoding="async">
+          </div>
+          <div class="service-split-content">
+            <span class="signature-badge">First-Class Travel</span>
+            <h3 class="service-split-title">Luxury Transportation</h3>
+            <p class="service-split-desc">
+              Experience premium travel with our fleet of luxury sedans and SUVs, offering exceptional comfort, elegance, and modern amenities. Perfect for business meetings, special occasions, VIP guests, and travelers seeking a first-class transportation experience.
+            </p>
+            <div class="signature-actions-row">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20book%20Luxury%20Transportation" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Reserve Luxury Ride ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Corporate Transportation -->
+        <div class="service-split-row reversed service-scroll-panel" id="corporate-transportation">
+          <div class="service-split-content">
+            <span class="signature-badge">Executive Mobility</span>
+            <h3 class="service-split-title">Corporate Transportation</h3>
+            <p class="service-split-desc">
+              Our corporate transportation solutions are tailored to meet the needs of businesses of all sizes. From executive travel and employee transportation to business meetings and long-term contracts, we deliver dependable, professional, and efficient mobility solutions.
+            </p>
+            <div class="signature-actions-row">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20inquire%20about%20Corporate%20Transportation" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Corporate Inquiry ↗</a>
+            </div>
+          </div>
+          <div class="service-split-visual">
+            <img src="images/service_corporate_travel.webp" alt="Executive Corporate Transportation Services" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <!-- 5. Fleet Services -->
+        <div class="service-split-row service-scroll-panel" id="fleet-services">
+          <div class="service-split-visual">
+            <img src="images/service_fleet_van.webp" alt="Chauffeur-Driven Cars, SUVs, Vans, Minibuses and Coaches" loading="lazy" decoding="async">
+          </div>
+          <div class="service-split-content">
+            <span class="signature-badge">Multi-Vehicle Fleet</span>
+            <h3 class="service-split-title">Fleet Services</h3>
+            <p class="service-split-desc">
+              We offer a comprehensive fleet of chauffeur-driven vehicles, including cars, SUVs, vans, minibuses, and coaches, suitable for individuals, families, corporate groups, and large events. Whatever your transportation requirement, we have the right vehicle to match your needs.
+            </p>
+            <div class="signature-actions-row">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20a%20quote%20for%20Fleet%20Services" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Request Fleet Quote ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Tourist Transportation -->
+        <div class="service-split-row reversed service-scroll-panel" id="tourist-transportation">
+          <div class="service-split-content">
+            <span class="signature-badge">Qatar Sightseeing</span>
+            <h3 class="service-split-title">Tourist Transportation</h3>
+            <p class="service-split-desc">
+              Discover Qatar’s iconic attractions with comfortable and reliable tourist transportation services. Whether you’re exploring the city’s landmarks, enjoying sightseeing tours, or traveling with family or groups, our vehicles ensure a relaxing and memorable journey.
+            </p>
+            <div class="signature-actions-row">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20book%20Tourist%20Transportation" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Book Tour Transport ↗</a>
+            </div>
+          </div>
+          <div class="service-split-visual">
+            <img src="images/service_tourist_doha.webp" alt="Tourist Transportation Across Doha Landmarks and Airport" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <!-- 7. Event Transportation -->
+        <div class="service-split-row service-scroll-panel" id="event-transportation">
+          <div class="service-split-visual">
+            <img src="images/service_event_vip.webp" alt="Event and VIP Group Transportation Logistics" loading="lazy" decoding="async">
+          </div>
+          <div class="service-split-content">
+            <span class="signature-badge">Events &amp; VIP Logistics</span>
+            <h3 class="service-split-title">Event Transportation</h3>
+            <p class="service-split-desc">
+              Make every event run smoothly with our professional transportation services for weddings, conferences, exhibitions, corporate events, and VIP gatherings. We provide well-coordinated travel solutions that ensure your guests arrive safely, comfortably, and on time.
+            </p>
+            <div class="signature-actions-row">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20plan%20Event%20Transportation" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Coordinate Event ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Concierge Dispatch CTA -->
+    <section class="luxury-section" style="padding-top: 0;">
+      <div class="concierge-booking-box reveal">
+        <div class="concierge-info-col">
+          <span class="section-tag-caps">✦ Tailored Mobility</span>
+          <h3>Need a Custom Vehicle or Multi-Day Schedule?</h3>
+          <p>
+            Our Doha dispatch team is available 24/7 to arrange airport meet-and-greets, executive sedans, corporate contracts, or full event fleets tailored to your itinerary.
+          </p>
+          <ul class="signature-features-list">
+            <li>24/7 flight monitoring &amp; around-the-clock airport transfers</li>
+            <li>Cars, luxury SUVs, vans, minibuses &amp; coaches ready for dispatch</li>
+            <li>Instant booking confirmation via WhatsApp or email</li>
+          </ul>
+          <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20need%20a%20custom%20transportation%20quote" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">
+            Message Transport Dispatch on WhatsApp 💬
+          </a>
+        </div>
+
+        <div class="quick-card-item concierge-guarantee-card">
+          <span class="quick-card-label">24/7 Dispatch Desk</span>
+          <h4 style="font-family: var(--font-display); font-size: 1.4rem; color: #FFFFFF; margin: 8px 0 14px;">Every Journey Covered</h4>
+          <p style="font-size: 0.92rem; color: var(--text-muted); line-height: 1.6;">
+            From solo executive airport arrivals to large-scale wedding and conference logistics across Qatar, our chauffeurs deliver comfort, safety, and punctuality on every trip.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Luxury Editorial Footer -->
+  <footer class="luxury-editorial-footer">
+    <div class="footer-inner-max">
+      <div class="footer-top-grid">
+
+        <div class="footer-brand-summary">
+          <div class="footer-brand-logo-wrap">
+            <img src="images/Vector-Smart-Object.png" alt="Oxford Adventure Tourism Logo" loading="lazy" decoding="async">
+            <div class="brand-name-group">
+              <span class="brand-main">OXFORD</span>
+              <span class="brand-tagline">Adventure Tourism</span>
+            </div>
+          </div>
+          <p class="footer-desc-text">
+            Oxford Adventure Tourism W.L.L. is Doha’s premier luxury adventure and executive transportation operator. Licensed by Qatar Tourism, delivering desert safaris, private yacht charters, and chauffeur mobility services.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-header">Navigation</h4>
+          <ul class="footer-nav-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="packages.html">Tour Packages</a></li>
+            <li><a href="services.html">Transportation Services</a></li>
+            <li><a href="about.html">About Our Fleet</a></li>
+            <li><a href="contact.html">Concierge Desk</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-header">Popular Packages</h4>
+          <ul class="footer-nav-links-list">
+            <li><a href="services.html#chauffeur-services">Chauffeur Services</a></li>
+            <li><a href="services.html#airport-transportation">Airport Transfers</a></li>
+            <li><a href="services.html#luxury-transportation">Luxury Sedans &amp; SUVs</a></li>
+            <li><a href="services.html#corporate-transportation">Corporate Mobility</a></li>
+            <li><a href="packages.html">Desert Safari (4 / 8 Hrs)</a></li>
+            <li><a href="packages.html">Doha City Tour (4 / 8 Hrs)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-header">Doha Concierge</h4>
+          <div class="footer-contact-details">
+            <p>📍 Doha, State of Qatar</p>
+            <p>📞 Phone: <a href="tel:+97472001133">+974 7200 1133</a></p>
+            <p>💬 WhatsApp: <a href="https://wa.me/97472001133" target="_blank" rel="noopener noreferrer">+974 7200 1133</a></p>
+            <p>✉️ Email: <a href="mailto:info@oxfordadventuretourism.com">info@oxfordadventure...</a></p>
+            <p style="color: #38BDF8; font-weight: 600;">🕒 Open Daily: 07:00 – 22:00 AST</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-row">
+        <div>© 2026 Oxford Adventure Tourism W.L.L. All rights reserved. Licensed in the State of Qatar.</div>
+        <div>Curated Luxury Adventures &amp; Transportation • Doha, Qatar</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20inquire%20about%20transportation%20services"
+     class="floating-whatsapp-action" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    💬
+  </a>
+
+  <!-- Floating Scroll To Top Button -->
+  <button class="floating-scroll-up-btn" id="scrollTopBtn" aria-label="Back to Top">
+    ↑
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -4,12 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Us — Oxford Adventure Tourism Qatar</title>
-  <meta name="description" content="Discover Oxford Adventure Tourism: 25+ years of delivering luxury desert safaris, 15,000-ft skydiving, and marine expeditions licensed by Qatar Tourism in Doha.">
+  <link rel="icon" type="image/x-icon" href="images/Vector-Smart-Object.png">
+  <meta name="description" content="Oxford Adventure Tourism — Your trusted partner in Qatar for luxury travel, curated city tours, desert safaris, fleet services, and executive chauffeur transportation.">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -17,6 +19,16 @@
 
   <!-- Background Watermark Texture (Subtle Opacity) -->
   <div class="site-bg-overlay" aria-hidden="true"></div>
+
+  <!-- Background Aeroplane Following Mouse Pointer (Medium Size) -->
+  <div class="bg-mouse-aeroplane" id="bgMouseAeroplane" aria-hidden="true">
+    <svg class="bg-plane-svg" viewBox="0 0 48 48" width="52" height="52">
+      <!-- Luxury Gold Jet Silhouette matching Oxford Logo -->
+      <path d="M24 2 C24.8 2 25.5 2.8 25.5 3.8 L25.5 16 L42 25.5 C43 26.1 43 27.2 42 27.5 L25.5 24 L25.5 36 L31.5 40.5 C32 41 31.8 41.8 31 42 L24.5 40.5 L18 42 C17.2 41.8 17 41 17.5 40.5 L23.5 36 L23.5 24 L7 27.5 C6 27.2 6 26.1 7 25.5 L23.5 16 L23.5 3.8 C23.5 2.8 24.2 2 24 2 Z"
+            fill="#C1933E" stroke="#E5BB63" stroke-width="0.8" />
+    </svg>
+    <div class="bg-plane-glow"></div>
+  </div>
 
   <!-- Top Scroll Progress Line -->
   <div class="scroll-progress-line" id="scrollProgressLine"></div>
@@ -32,15 +44,14 @@
 
       <nav class="header-nav-links" id="headerNavLinks">
         <a href="index.html" class="nav-item-link">Home</a>
-        <a href="adventures.html" class="nav-item-link">Adventures</a>
-        <a href="destinations.html" class="nav-item-link">Destinations</a>
-        <a href="skydiving.html" class="nav-item-link">Skydiving</a>
+        <a href="packages.html" class="nav-item-link">Tour Packages</a>
+        <a href="services.html" class="nav-item-link">Services</a>
         <a href="about.html" class="nav-item-link active">About Us</a>
         <a href="contact.html" class="nav-item-link">Contact</a>
       </nav>
 
       <div class="header-actions">
-        <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20inquire%20about%20your%20services" 
+        <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20inquire%20about%20your%20services"
            target="_blank" rel="noopener noreferrer" class="btn-pill-solid">
           <span>WhatsApp Concierge</span>
         </a>
@@ -50,7 +61,7 @@
   </header>
 
   <main>
-    <!-- Page Hero Banner (Full Screen Video Showcase with Heritage Bedouin Arch Curve) -->
+    <!-- Page Hero Banner -->
     <section class="page-hero-banner video-hero reveal">
       <div class="banner-video-bg">
         <video class="banner-video-elem" autoplay muted loop playsinline poster="images/poster_crater.jpg">
@@ -58,19 +69,20 @@
         </video>
         <div class="cinematic-vignette-overlay" aria-hidden="true"></div>
       </div>
+
       <div class="hero-ocean-container hero-layout-left-up-right-down">
         <h1 class="hero-editorial-title">
-          <span class="hero-title-eyebrow">🇶🇦 Doha Heritage</span>
-          <span class="hero-title-main">25 Years of</span>
-          <span class="hero-title-sub">Desert Mastery</span>
+          <span class="hero-title-eyebrow">🇶🇦 About Us</span>
+          <span class="hero-title-main">Your Trusted</span>
+          <span class="hero-title-sub">Travel Partner in Qatar</span>
         </h1>
 
         <div class="hero-editorial-aside">
           <p class="hero-editorial-caption">
-            We believe discerning travelers deserve transformative luxury expeditions that unveil the raw beauty and majestic soul of Qatar.
+            Creating seamless travel solutions for individuals, families, corporate travelers, and adventure seekers exploring Qatar with confidence and comfort.
           </p>
           <a href="#legacy" class="btn-pill-glass">
-            <span>Discover our legacy</span>
+            <span>Discover our story</span>
             <span class="arrow">↗</span>
           </a>
         </div>
@@ -89,92 +101,138 @@
       </div>
     </section>
 
-    <!-- Heritage & Story -->
-    <section class="luxury-section" id="legacy">
-      <div class="signature-panel reveal">
-        <div class="signature-panel-visual">
-          <img src="images/qatar_desert_safari.jpg" alt="Oxford Adventure Desert Fleet">
-        </div>
-        <div class="signature-panel-content">
-          <span class="signature-badge">Our Legacy</span>
-          <h2 class="signature-title">25 Years of Desert & Marine Mastery</h2>
-          <p class="signature-desc">
-            Founded in Doha, Oxford Adventure Tourism W.L.L. has grown from a specialized desert navigation unit into Qatar’s most decorated outdoor luxury expedition house.
-          </p>
-          <p class="signature-desc">
-            Licensed by Qatar Tourism, we combine Bedouin heritage, high-performance engineering, and white-glove hospitality to curate experiences that exceed the expectations of global royalty, diplomats, and luxury explorers.
-          </p>
-          <div class="signature-actions-row">
-            <a href="adventures.html" class="btn-pill-solid">Explore Our Expeditions ↗</a>
-            <a href="contact.html" class="btn-pill-glass">Contact Team</a>
+    <!-- About Us Layered Perspective Gallery Showcase -->
+    <section class="about-fan-showcase reveal" id="legacy">
+      <div class="about-fan-stage">
+
+        <!-- Left Cascading Wing (Inner to Outer) -->
+        <div class="about-fan-wing about-fan-left" aria-hidden="true">
+          <div class="fan-card fan-card-4">
+            <img src="images/tour packages/kayaking-purple-island.webp" alt="Purple Island Kayaking Qatar" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-card fan-card-3">
+            <img src="images/tour packages/zakreet-and-richard-serra-tour.webp" alt="Zekreet and Richard Serra Sculptures" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-card fan-card-2">
+            <img src="images/tour packages/dessert-safari-4hr-1000x600.webp" alt="Desert Safari Inland Sea" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-card fan-card-1">
+            <img src="images/tour packages/Doha-City-Tour-8Hrs-.webp" alt="Doha City Tour Skyline" loading="lazy" decoding="async">
           </div>
         </div>
+
+        <!-- Centered Editorial Text -->
+        <div class="about-fan-center">
+          <span class="about-fan-eyebrow">Oxford Adventure Tourism</span>
+          <h2 class="about-fan-title">Your Trusted Partner for Exceptional Travel Experiences</h2>
+          <p class="about-fan-desc">
+            We believe that every journey should be more than just a trip—it should be an unforgettable experience. Based in Qatar, we specialize in creating seamless travel solutions for individuals, families, corporate travelers, and adventure seekers who want to explore the world with confidence and comfort.
+          </p>
+          <div class="about-fan-actions">
+            <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20book%20a%20journey" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">Book Now ↗</a>
+            <a href="packages.html" class="btn-pill-glass about-btn-outline">Tour Packages</a>
+          </div>
+          <div class="about-fan-emblem" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C1933E" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"/>
+              <ellipse cx="12" cy="12" rx="4.5" ry="10"/>
+              <path d="M2 12h20"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Right Cascading Wing (Inner to Outer) -->
+        <div class="about-fan-wing about-fan-right" aria-hidden="true">
+          <div class="fan-card fan-card-4">
+            <img src="images/tour packages/majlis-experience.webp" alt="Qatari Majlis Cultural Experience" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-card fan-card-3">
+            <img src="images/tour packages/North-Heritage-Tours-1000x600.webp" alt="North Heritage Al Zubara Fort" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-card fan-card-2">
+            <img src="images/service_luxury_sedan.webp" alt="Luxury Chauffeur Transportation Qatar" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-card fan-card-1">
+            <img src="images/tour packages/dubai-dhow-cruise-3-1000x600-yatch-trip.webp" alt="Traditional Dhow Boat Cruise Doha" loading="lazy" decoding="async">
+          </div>
+        </div>
+
       </div>
     </section>
 
-    <!-- Key Milestone Numbers -->
-    <section class="luxury-section" style="padding-top: 0;">
-      <div class="skydive-stats-dashboard reveal">
-        <div class="skydive-stat-box">
-          <span class="skydive-stat-num">25+</span>
-          <span class="skydive-stat-label">Years of Operation</span>
-        </div>
-        <div class="skydive-stat-box">
-          <span class="skydive-stat-num">50,000+</span>
-          <span class="skydive-stat-label">Travelers Guided</span>
-        </div>
-        <div class="skydive-stat-box">
-          <span class="skydive-stat-num">100%</span>
-          <span class="skydive-stat-label">Safety Compliance</span>
-        </div>
-        <div class="skydive-stat-box">
-          <span class="skydive-stat-num">4.9 / 5</span>
-          <span class="skydive-stat-label">Average Guest Rating</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- The Executive Fleet -->
+    <!-- Our Amazing Services (4 Featured Links matching real site) -->
     <section class="luxury-section" style="padding-top: 0;">
       <div class="section-head-editorial reveal">
         <div>
-          <span class="section-tag-caps">✦ Unrivaled Hardware</span>
-          <h2 class="section-title-large">The Oxford Fleet</h2>
-          <p class="section-desc-lead">Our privately maintained fleet of luxury vehicles, private yachts, and aircraft.</p>
+          <span class="section-tag-caps">✦ Our Amazing Services</span>
+          <h2 class="section-title-large">Core Transportation Solutions</h2>
+          <p class="section-desc-lead">Dedicated mobility services tailored for executives, groups, VIP guests, and airport travelers across Qatar.</p>
         </div>
+        <a href="services.html" class="btn-pill-glass">View All Services <span class="arrow">↗</span></a>
       </div>
 
-      <div class="destinations-panoramic-grid">
+      <div class="adventures-luxury-grid">
 
-        <div class="panoramic-card reveal">
-          <img src="images/qatar_desert_safari.jpg" alt="Toyota Land Cruiser V8" class="panoramic-card-bg">
-          <div class="panoramic-card-overlay">
-            <span class="panoramic-top-tag">Desert Fleet</span>
-            <div>
-              <h3 class="panoramic-title">Toyota Land Cruiser V8</h3>
-              <p class="panoramic-desc">Customized high-clearance desert suspension, reinforced roll-cages, and chilled leather cabins.</p>
+        <div class="luxury-card reveal">
+          <div class="luxury-card-media">
+            <img src="images/service_fleet_van.webp" alt="Fleet Services Qatar" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Multi-Vehicle</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Fleet Services</h3>
+            </div>
+            <p class="card-desc-text">Chauffeur-driven cars, SUVs, vans, minibuses, and coaches suited for individuals, families, corporate groups, and large events.</p>
+            <div class="card-booking-actions">
+              <a href="services.html#fleet-services" class="btn-pill-solid" style="width: 100%; justify-content: center; padding: 9px 14px; font-size: 0.84rem;">Explore Service ↗</a>
             </div>
           </div>
         </div>
 
-        <div class="panoramic-card reveal delay-1">
-          <img src="images/qatar_luxury_yacht.jpg" alt="Private Luxury Yacht" class="panoramic-card-bg">
-          <div class="panoramic-card-overlay">
-            <span class="panoramic-top-tag">Marine Fleet</span>
-            <div>
-              <h3 class="panoramic-title">55ft Triple-Deck Yacht</h3>
-              <p class="panoramic-desc">Equipped with sundeck loungers, air-conditioned salons, swimming deck, and water toy launch pads.</p>
+        <div class="luxury-card reveal delay-1">
+          <div class="luxury-card-media">
+            <img src="images/service_corporate_travel.webp" alt="Corporate Transportation Qatar" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Executive</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Corporate Transportation</h3>
+            </div>
+            <p class="card-desc-text">Dependable business mobility from executive travel and meetings to employee transport and long-term corporate contracts.</p>
+            <div class="card-booking-actions">
+              <a href="services.html#corporate-transportation" class="btn-pill-solid" style="width: 100%; justify-content: center; padding: 9px 14px; font-size: 0.84rem;">Explore Service ↗</a>
             </div>
           </div>
         </div>
 
-        <div class="panoramic-card reveal delay-2">
-          <img src="images/hero_skydiving.jpg" alt="Twin Engine Jump Aircraft" class="panoramic-card-bg">
-          <div class="panoramic-card-overlay">
-            <span class="panoramic-top-tag">Aviation Fleet</span>
-            <div>
-              <h3 class="panoramic-title">Turbine Jump Aircraft</h3>
-              <p class="panoramic-desc">High-altitude climb to 15,000 feet in under 15 minutes with panoramic in-flight photography windows.</p>
+        <div class="luxury-card reveal delay-2">
+          <div class="luxury-card-media">
+            <img src="images/service_luxury_sedan.webp" alt="Luxury Transportation Qatar" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">First-Class</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Luxury Transportation</h3>
+            </div>
+            <p class="card-desc-text">Premium travel in executive sedans and flagship SUVs with modern amenities for meetings, special occasions, and VIP guests.</p>
+            <div class="card-booking-actions">
+              <a href="services.html#luxury-transportation" class="btn-pill-solid" style="width: 100%; justify-content: center; padding: 9px 14px; font-size: 0.84rem;">Explore Service ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="luxury-card reveal">
+          <div class="luxury-card-media">
+            <img src="images/service_airport_transfer.webp" alt="Airport Transportation Qatar" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">24/7 Transfers</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Airport Transportation</h3>
+            </div>
+            <p class="card-desc-text">Around-the-clock airport pick-up and drop-off with real-time flight schedule monitoring for stress-free arrivals.</p>
+            <div class="card-booking-actions">
+              <a href="services.html#airport-transportation" class="btn-pill-solid" style="width: 100%; justify-content: center; padding: 9px 14px; font-size: 0.84rem;">Explore Service ↗</a>
             </div>
           </div>
         </div>
@@ -182,36 +240,37 @@
       </div>
     </section>
 
-    <!-- The Oxford Standard Pillars -->
+    <!-- Wonderful Services For You / Services We Offer -->
     <section class="luxury-section" style="padding-top: 0;">
       <div class="section-head-editorial reveal" style="text-align: center; justify-content: center; flex-direction: column;">
-        <span class="section-tag-caps">✦ Pillars of Distinction</span>
-        <h2 class="section-title-large">The Values That Define Us</h2>
+        <span class="section-tag-caps">✦ Wonderful Services For You</span>
+        <h2 class="section-title-large">Services We Offer</h2>
+        <p class="section-desc-lead" style="margin: 0 auto;">Complete hospitality, local expertise, and comfort at every step of your Qatar stay.</p>
       </div>
 
       <div class="pillars-grid reveal">
         <div class="pillar-box">
-          <div class="pillar-icon-wrap">🛡️</div>
-          <h3 class="pillar-title">Uncompromising Safety</h3>
-          <p class="pillar-desc">Continuous telemetry monitoring, certified medical emergency marshals, and daily aircraft and vehicle inspections.</p>
+          <div class="pillar-icon-wrap">🧭</div>
+          <h3 class="pillar-title">Licensed Tour Guides</h3>
+          <p class="pillar-desc">Knowledgeable English-speaking guides sharing the history, architecture, and heritage of Doha, Al Zubara, and the Inland Sea.</p>
         </div>
 
         <div class="pillar-box">
-          <div class="pillar-icon-wrap">👑</div>
-          <h3 class="pillar-title">True Exclusivity</h3>
-          <p class="pillar-desc">Private charters and custom-timed departures tailored entirely around your privacy and personal schedule.</p>
+          <div class="pillar-icon-wrap">🚘</div>
+          <h3 class="pillar-title">24/7 Pickup &amp; Drop</h3>
+          <p class="pillar-desc">Punctual door-to-door transfers from Hamad International Airport, hotels, ports, and private residences across Qatar.</p>
         </div>
 
         <div class="pillar-box">
-          <div class="pillar-icon-wrap">🌿</div>
-          <h3 class="pillar-title">Eco-Conservation</h3>
-          <p class="pillar-desc">Deep commitment to preserving Qatar's delicate desert fauna, coral ecosystems, and Al Thakira mangrove wildlife.</p>
+          <div class="pillar-icon-wrap">🏜️</div>
+          <h3 class="pillar-title">Desert &amp; Marine Tours</h3>
+          <p class="pillar-desc">Seamless 4x4 dune bashing, 5-star desert camping, traditional wooden Dhow cruises, Purple Island kayaking, and deep-sea fishing.</p>
         </div>
 
         <div class="pillar-box">
           <div class="pillar-icon-wrap">🤝</div>
-          <h3 class="pillar-title">Personal Concierge</h3>
-          <p class="pillar-desc">Dedicated tour coordinator assigned to every guest from booking inquiry through hotel drop-off.</p>
+          <h3 class="pillar-title">Bespoke Hospitality</h3>
+          <p class="pillar-desc">Curated refreshments, Majlis cultural welcomes, corporate account support, and direct WhatsApp concierge assistance.</p>
         </div>
       </div>
     </section>
@@ -224,14 +283,14 @@
 
         <div class="footer-brand-summary">
           <div class="footer-brand-logo-wrap">
-            <img src="images/Vector-Smart-Object.png" alt="Oxford Adventure Tourism Logo">
+            <img src="images/Vector-Smart-Object.png" alt="Oxford Adventure Tourism Logo" loading="lazy" decoding="async">
             <div class="brand-name-group">
               <span class="brand-main">OXFORD</span>
               <span class="brand-tagline">Adventure Tourism</span>
             </div>
           </div>
           <p class="footer-desc-text">
-            Oxford Adventure Tourism W.L.L. is Doha’s premier luxury adventure operator. Licensed by Qatar Tourism, delivering extraordinary desert safaris, 15,000 ft skydiving, and private yacht charters.
+            Oxford Adventure Tourism W.L.L. is Doha’s premier luxury adventure and transportation operator. Licensed by Qatar Tourism, delivering curated city tours, desert safaris, heritage journeys, and chauffeur mobility.
           </p>
         </div>
 
@@ -239,23 +298,22 @@
           <h4 class="footer-col-header">Navigation</h4>
           <ul class="footer-nav-links-list">
             <li><a href="index.html">Home</a></li>
-            <li><a href="adventures.html">All Adventures</a></li>
-            <li><a href="destinations.html">Destinations</a></li>
-            <li><a href="skydiving.html">15,000 Ft Skydiving</a></li>
-            <li><a href="about.html">About Our Fleet</a></li>
+            <li><a href="packages.html">Tour Packages</a></li>
+            <li><a href="services.html">Transportation Services</a></li>
+            <li><a href="about.html">About Us</a></li>
             <li><a href="contact.html">Concierge Desk</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-col-header">Signatures</h4>
+          <h4 class="footer-col-header">Popular Packages</h4>
           <ul class="footer-nav-links-list">
-            <li><a href="adventures.html">Inland Sea Safari</a></li>
-            <li><a href="skydiving.html">Arabian Gulf Skydive</a></li>
-            <li><a href="adventures.html">Private Yacht Cruise</a></li>
-            <li><a href="adventures.html">Purple Island Kayaks</a></li>
-            <li><a href="adventures.html">Sunrise Ballooning</a></li>
-            <li><a href="adventures.html">Bedouin Glamping</a></li>
+            <li><a href="packages.html">Doha City Tour (4 / 8 Hrs)</a></li>
+            <li><a href="packages.html">Desert Safari (4 / 8 Hrs)</a></li>
+            <li><a href="packages.html">Zekreet &amp; Richard Serra</a></li>
+            <li><a href="packages.html">Kayaking Purple Island</a></li>
+            <li><a href="packages.html">North Heritage Tour</a></li>
+            <li><a href="services.html">Chauffeur &amp; Airport</a></li>
           </ul>
         </div>
 
@@ -274,12 +332,12 @@
 
       <div class="footer-bottom-row">
         <div>© 2026 Oxford Adventure Tourism W.L.L. All rights reserved. Licensed in the State of Qatar.</div>
-        <div>Curated Luxury Adventures • Privé Journey Design System</div>
+        <div>Curated Luxury Adventures &amp; Transportation • Doha, Qatar</div>
       </div>
     </div>
   </footer>
 
-  <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20inquire%20about%20your%20tours" 
+  <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20inquire%20about%20your%20tours"
      class="floating-whatsapp-action" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
     💬
   </a>

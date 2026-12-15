@@ -18,6 +18,16 @@
   <!-- Background Watermark Texture (Subtle Opacity) -->
   <div class="site-bg-overlay" aria-hidden="true"></div>
 
+  <!-- Background Aeroplane Following Mouse Pointer (Medium Size) -->
+  <div class="bg-mouse-aeroplane" id="bgMouseAeroplane" aria-hidden="true">
+    <svg class="bg-plane-svg" viewBox="0 0 48 48" width="52" height="52">
+      <!-- Luxury Gold Jet Silhouette matching Oxford Logo -->
+      <path d="M24 2 C24.8 2 25.5 2.8 25.5 3.8 L25.5 16 L42 25.5 C43 26.1 43 27.2 42 27.5 L25.5 24 L25.5 36 L31.5 40.5 C32 41 31.8 41.8 31 42 L24.5 40.5 L18 42 C17.2 41.8 17 41 17.5 40.5 L23.5 36 L23.5 24 L7 27.5 C6 27.2 6 26.1 7 25.5 L23.5 16 L23.5 3.8 C23.5 2.8 24.2 2 24 2 Z"
+            fill="#C1933E" stroke="#E5BB63" stroke-width="0.8" />
+    </svg>
+    <div class="bg-plane-glow"></div>
+  </div>
+
   <!-- Top Scroll Progress Line -->
   <div class="scroll-progress-line" id="scrollProgressLine"></div>
 
@@ -32,9 +42,8 @@
 
       <nav class="header-nav-links" id="headerNavLinks">
         <a href="index.html" class="nav-item-link">Home</a>
-        <a href="adventures.html" class="nav-item-link">Adventures</a>
-        <a href="destinations.html" class="nav-item-link">Destinations</a>
-        <a href="skydiving.html" class="nav-item-link">Skydiving</a>
+        <a href="packages.html" class="nav-item-link">Tour Packages</a>
+        <a href="services.html" class="nav-item-link">Services</a>
         <a href="about.html" class="nav-item-link">About Us</a>
         <a href="contact.html" class="nav-item-link active">Contact</a>
       </nav>
@@ -134,15 +143,20 @@
           </div>
 
           <div class="form-group-field">
-            <label class="form-field-label" for="bookingAdventure">Desired Adventure</label>
+            <label class="form-field-label" for="bookingAdventure">Desired Package or Service</label>
             <select id="bookingAdventure" class="form-select-element">
-              <option value="Inland Sea 4x4 Dune Bashing">Inland Sea 4x4 Dune Bashing</option>
-              <option value="15,000 Ft Tandem Skydiving">15,000 Ft Tandem Skydiving</option>
-              <option value="Private 55ft Luxury Yacht Charter">Private 55ft Luxury Yacht Charter</option>
-              <option value="Purple Island Mangrove Kayaking">Purple Island Mangrove Kayaking</option>
-              <option value="Sunrise Hot Air Balloon">Sunrise Hot Air Balloon</option>
-              <option value="VIP Bedouin Desert Glamping">VIP Bedouin Desert Glamping</option>
-              <option value="Custom Multi-Day VIP Itinerary">Custom Multi-Day VIP Itinerary</option>
+              <option value="Doha City Tour (4 Hrs)">Doha City Tour (4 Hrs)</option>
+              <option value="Doha City Tour (8 Hrs)">Doha City Tour (8 Hrs)</option>
+              <option value="Desert Safari (4 Hrs)">Desert Safari (4 Hrs)</option>
+              <option value="Desert Safari (8 Hrs)">Desert Safari (8 Hrs)</option>
+              <option value="Overnight Camping in the Desert (8 Hrs)">Overnight Camping in the Desert (8 Hrs)</option>
+              <option value="Education City Tour (4 Hrs)">Education City Tour (4 Hrs)</option>
+              <option value="Zekreet & Richard Serra Tour (5 Hrs)">Zekreet &amp; Richard Serra Tour (5 Hrs)</option>
+              <option value="Kayaking Purple Island (5 Hrs)">Kayaking Purple Island (5 Hrs)</option>
+              <option value="North Heritage Tour (6 Hrs)">North Heritage Tour (6 Hrs)</option>
+              <option value="Dhow Boat & Yacht Trip (1 Hr)">Dhow Boat &amp; Yacht Trip (1 Hr)</option>
+              <option value="Chauffeur / Airport Transportation">Chauffeur / Airport Transportation</option>
+              <option value="Custom Qatar Itinerary">Custom Qatar Itinerary</option>
             </select>
           </div>
 
@@ -170,40 +184,120 @@
       </div>
     </section>
 
-    <!-- Frequently Asked Questions -->
-    <section class="luxury-section" style="padding-top: 0;">
-      <div class="section-head-editorial reveal" style="text-align: center; justify-content: center; flex-direction: column;">
-        <span class="section-tag-caps">✦ Intelligence & Protocols</span>
-        <h2 class="section-title-large">Frequently Asked Questions</h2>
-      </div>
+    <!-- General FAQs Accordion -->
+    <section class="luxury-section" id="faqs" style="padding-top: 0;">
+      <div class="faq-section-wrap reveal">
+        <h2 class="faq-heading">General FAQs</h2>
+        <div class="faq-accordion-list">
 
-      <div class="pillars-grid reveal">
-        <div class="pillar-box">
-          <h3 class="pillar-title" style="font-size: 1.05rem;">What is included in the Inland Sea Safari?</h3>
-          <p class="pillar-desc" style="font-size: 0.88rem; margin-top: 8px;">
-            Private roundtrip pickup from any Doha hotel or airport in an executive Toyota Land Cruiser V8, professional desert marshal, 50m dune bashing, sandboarding, camel rides, and traditional Arabic hospitality at our beach camp.
-          </p>
-        </div>
+          <div class="faq-item open">
+            <button type="button" class="faq-question-btn" aria-expanded="true">
+              <span>1 - Can I book transportation for weddings or events?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Certainly. We offer dedicated transportation services for weddings, conferences, exhibitions, corporate events, and VIP guests.
+              </div>
+            </div>
+          </div>
 
-        <div class="pillar-box">
-          <h3 class="pillar-title" style="font-size: 1.05rem;">Is prior experience needed for skydiving?</h3>
-          <p class="pillar-desc" style="font-size: 0.88rem; margin-top: 8px;">
-            None whatsoever. You jump securely harnessed to a certified USPA tandem master instructor after an informative 20-minute ground briefing.
-          </p>
-        </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>2 - How can I make a booking?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                You can book by phone, email, WhatsApp, or through our online booking form. Our team will confirm your reservation promptly.
+              </div>
+            </div>
+          </div>
 
-        <div class="pillar-box">
-          <h3 class="pillar-title" style="font-size: 1.05rem;">What should I wear on desert and boat tours?</h3>
-          <p class="pillar-desc" style="font-size: 0.88rem; margin-top: 8px;">
-            Comfortable, breathable cotton attire and sunglasses. For yacht charters, swimwear and boat-friendly footwear are recommended. In desert winter evenings, bring a light jacket.
-          </p>
-        </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>3 - Can I reserve vehicles for large groups?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. Our fleet includes vans, minibuses, and luxury coaches suitable for groups of all sizes.
+              </div>
+            </div>
+          </div>
 
-        <div class="pillar-box">
-          <h3 class="pillar-title" style="font-size: 1.05rem;">What is your cancellation policy?</h3>
-          <p class="pillar-desc" style="font-size: 0.88rem; margin-top: 8px;">
-            We offer full refunds or flexible rescheduling up to 24 hours prior to departure. Flights or marine departures impacted by severe weather conditions are fully refunded or rebooked.
-          </p>
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>4 - Do you provide transportation for sightseeing tours?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. We offer private city tours, sightseeing transportation, and customized tourist transportation across Qatar.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>5 - Are your vehicles insured and regularly maintained?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. Every vehicle in our fleet undergoes regular maintenance, safety inspections, and is fully insured for your peace of mind.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>6 - Do you provide airport transfers 24/7?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. Our airport transfer services operate 24 hours a day, ensuring timely pickups and drop-offs regardless of your flight schedule.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>7 - Can I book a chauffeur by the hour?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Absolutely. We offer flexible hourly, half-day, and full-day chauffeur services to suit your travel requirements.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>8 - Are your chauffeurs professionally trained?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. All our chauffeurs are licensed, experienced, professionally trained, and committed to delivering exceptional customer service.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question-btn" aria-expanded="false">
+              <span>9 - Do you offer transportation for corporate clients?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="faq-answer-panel">
+              <div class="faq-answer-inner">
+                Yes. We provide customized corporate transportation solutions, including employee transport, executive travel, long-term contracts, and business event transportation.
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -223,7 +317,7 @@
             </div>
           </div>
           <p class="footer-desc-text">
-            Oxford Adventure Tourism W.L.L. is Doha’s premier luxury adventure operator. Licensed by Qatar Tourism, delivering extraordinary desert safaris, 15,000 ft skydiving, and private yacht charters.
+            Oxford Adventure Tourism W.L.L. is Doha’s premier luxury adventure and transportation operator. Licensed by Qatar Tourism, delivering curated city tours, desert safaris, heritage journeys, and chauffeur mobility.
           </p>
         </div>
 
@@ -231,23 +325,22 @@
           <h4 class="footer-col-header">Navigation</h4>
           <ul class="footer-nav-links-list">
             <li><a href="index.html">Home</a></li>
-            <li><a href="adventures.html">All Adventures</a></li>
-            <li><a href="destinations.html">Destinations</a></li>
-            <li><a href="skydiving.html">15,000 Ft Skydiving</a></li>
+            <li><a href="packages.html">Tour Packages</a></li>
+            <li><a href="services.html">Transportation Services</a></li>
             <li><a href="about.html">About Our Fleet</a></li>
             <li><a href="contact.html">Concierge Desk</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-col-header">Signatures</h4>
+          <h4 class="footer-col-header">Popular Packages</h4>
           <ul class="footer-nav-links-list">
-            <li><a href="adventures.html">Inland Sea Safari</a></li>
-            <li><a href="skydiving.html">Arabian Gulf Skydive</a></li>
-            <li><a href="adventures.html">Private Yacht Cruise</a></li>
-            <li><a href="adventures.html">Purple Island Kayaks</a></li>
-            <li><a href="adventures.html">Sunrise Ballooning</a></li>
-            <li><a href="adventures.html">Bedouin Glamping</a></li>
+            <li><a href="packages.html">Doha City Tour (4 / 8 Hrs)</a></li>
+            <li><a href="packages.html">Desert Safari (4 / 8 Hrs)</a></li>
+            <li><a href="packages.html">Zekreet &amp; Richard Serra</a></li>
+            <li><a href="packages.html">Kayaking Purple Island</a></li>
+            <li><a href="packages.html">North Heritage Tour</a></li>
+            <li><a href="services.html">Chauffeur &amp; Airport</a></li>
           </ul>
         </div>
 

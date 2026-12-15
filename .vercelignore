@@ -1,0 +1,6 @@
+# Exclude unused / legacy oversized media from Vercel static deployment
+images/4115726-uhd_3840_2160_25fps.mp4
+Untitled_Scene_12-10_06_25_03_20261210120511.mp4
+images/Vector Smart Object.ai
+new/
+server.js

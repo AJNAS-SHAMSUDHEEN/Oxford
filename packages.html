@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tour Packages — Oxford Adventure Tourism Qatar</title>
+  <link rel="icon" type="image/x-icon" href="images/Vector-Smart-Object.png">
+  <meta name="description" content="Explore 21 curated Qatar tour packages by Oxford Adventure Tourism: Doha City Tours, Desert Safaris, Zekreet & Richard Serra, North Heritage, Purple Island Kayaking, Dhow Cruises, Majlis, and Falconry.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Watermark Texture (Subtle Opacity) -->
+  <div class="site-bg-overlay" aria-hidden="true"></div>
+
+  <!-- Background Aeroplane Following Mouse Pointer (Medium Size) -->
+  <div class="bg-mouse-aeroplane" id="bgMouseAeroplane" aria-hidden="true">
+    <svg class="bg-plane-svg" viewBox="0 0 48 48" width="52" height="52">
+      <!-- Luxury Gold Jet Silhouette matching Oxford Logo -->
+      <path d="M24 2 C24.8 2 25.5 2.8 25.5 3.8 L25.5 16 L42 25.5 C43 26.1 43 27.2 42 27.5 L25.5 24 L25.5 36 L31.5 40.5 C32 41 31.8 41.8 31 42 L24.5 40.5 L18 42 C17.2 41.8 17 41 17.5 40.5 L23.5 36 L23.5 24 L7 27.5 C6 27.2 6 26.1 7 25.5 L23.5 16 L23.5 3.8 C23.5 2.8 24.2 2 24 2 Z"
+            fill="#C1933E" stroke="#E5BB63" stroke-width="0.8" />
+    </svg>
+    <div class="bg-plane-glow"></div>
+  </div>
+
+  <!-- Top Scroll Progress Line -->
+  <div class="scroll-progress-line" id="scrollProgressLine"></div>
+
+  <!-- Sticky Glass Navbar -->
+  <header class="main-glass-header">
+    <div class="header-glass-container">
+      <a href="index.html" class="header-brand" aria-label="Oxford Adventure Home">
+        <div class="logo-glass-frame">
+          <img src="images/Vector-Smart-Object.png" alt="Oxford Adventure Tourism" width="48" height="48">
+        </div>
+      </a>
+
+      <nav class="header-nav-links" id="headerNavLinks">
+        <a href="index.html" class="nav-item-link">Home</a>
+        <a href="packages.html" class="nav-item-link active">Tour Packages</a>
+        <a href="services.html" class="nav-item-link">Services</a>
+        <a href="about.html" class="nav-item-link">About Us</a>
+        <a href="contact.html" class="nav-item-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20inquire%20about%20your%20Tour%20Packages"
+           target="_blank" rel="noopener noreferrer" class="btn-pill-solid">
+          <span>WhatsApp Concierge</span>
+        </a>
+        <button class="mobile-toggle-btn" id="mobileMenuToggle" aria-label="Toggle Navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero Banner with Desert Video -->
+    <section class="page-hero-banner video-hero reveal">
+      <div class="banner-video-bg">
+        <video class="banner-video-elem" autoplay muted loop playsinline poster="images/poster_desert.jpg">
+          <source src="images/coverr-driving-in-the-desert-8925-1080p.mp4" type="video/mp4">
+        </video>
+        <div class="cinematic-vignette-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-ocean-container hero-layout-right-up-left-down">
+        <h1 class="hero-editorial-title">
+          <span class="hero-title-eyebrow">✦ Curated Journeys</span>
+          <span class="hero-title-main">Tour Packages</span>
+          <span class="hero-title-sub">Discover Authentic Qatar</span>
+        </h1>
+
+        <div class="hero-editorial-aside">
+          <p class="hero-editorial-caption">
+            21 handcrafted private tours across Doha city landmarks, UNESCO heritage forts, Inland Sea dunes, mangrove kayaking, and Arabian traditions.
+          </p>
+          <a href="#all-packages" class="btn-pill-glass">
+            <span>Explore all packages</span>
+            <span class="arrow">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Single Clean White Ocean Wave Divider -->
+      <div class="organic-dune-divider" aria-hidden="true">
+        <svg class="editorial-waves" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+          <defs>
+            <path id="gentle-wave-packages" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+          </defs>
+          <g class="wave-parallax">
+            <use xlink:href="#gentle-wave-packages" x="48" y="7" fill="#FFFFFF" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- All 21 Tour Packages Section -->
+    <section class="luxury-section" id="all-packages">
+      <div class="section-head-editorial reveal">
+        <div>
+          <span class="section-tag-caps">✦ Qatar Collection</span>
+          <h2 class="section-title-large">All 21 Tour Packages</h2>
+          <p class="section-desc-lead">Every tour includes air-conditioned transportation, an English-speaking licensed guide, mineral water, tea/coffee or cool beverages, snacks, and onboard Wi-Fi.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Category Filter Tabs -->
+      <div class="filter-tabs-bar reveal" style="margin-bottom: 36px;">
+        <button class="filter-tab-pill active" data-filter="all">All Packages (21)</button>
+        <button class="filter-tab-pill" data-filter="city">City &amp; Architecture (6)</button>
+        <button class="filter-tab-pill" data-filter="desert">Desert &amp; West Coast (4)</button>
+        <button class="filter-tab-pill" data-filter="culture">Culture &amp; Heritage (5)</button>
+        <button class="filter-tab-pill" data-filter="marine">Marine &amp; Nature (3)</button>
+        <button class="filter-tab-pill" data-filter="tradition">Equestrian &amp; Falconry (3)</button>
+      </div>
+
+      <div class="adventures-luxury-grid packages-grid-3col">
+
+        <!-- 1. Education City Tour (4 Hrs) -->
+        <div class="luxury-card reveal" data-category="city">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/Education-City-Tour.webp" alt="Education City Tour Qatar Foundation" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">City &amp; Architecture</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Education City Tour (4 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Explore Qatar Foundation’s landmark campus in Al Rayyan—home to world-class universities, Qatar National Library, Mathaf Modern Art Museum, Al Shaqab Academy, and Oxygen Park.</p>
+            <div class="card-specs-row">
+              <span>🚙 Private Transport</span> • <span>🗣 English Guide</span> • <span>📶 Wi-Fi &amp; Snacks</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Education%20City%20Tour%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Education%20City%20Tour%20(4%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Education%20City%20Tour%20(4%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Doha City Tour (4 Hrs) -->
+        <div class="luxury-card reveal delay-1" data-category="city">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/Doha-City-Tour-4-Hrs-.webp" alt="Doha City Tour 4 Hours" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">City &amp; Architecture</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Doha City Tour (4 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Choose from three curated city routes with a licensed guide covering Souq Waqif, Doha Corniche, Katara Cultural Village, The Pearl, Museum of Islamic Art, NMOQ, and State Mosque.</p>
+            <div class="card-specs-row">
+              <span>🏙 3 Route Options</span> • <span>🗣 Licensed Guide</span> • <span>📶 Wi-Fi</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Doha%20City%20Tour%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Doha%20City%20Tour%20(4%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Doha%20City%20Tour%20(4%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Doha City Tour (8 Hrs) -->
+        <div class="luxury-card reveal delay-2" data-category="city">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/Doha-City-Tour-8Hrs-.webp" alt="Doha City Tour Full Day 8 Hours" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">City &amp; Architecture</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 5.0</span>
+              <span class="avatar-joined-text">⏱ 8 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Doha City Tour (8 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Full-day Doha immersion across Katara, State Mosque, Souq Waqif, Corniche, National Museum, MIA or Msheireb Museums, The Pearl-Qatar, and a World Cup stadium exterior stop.</p>
+            <div class="card-specs-row">
+              <span>🏛 Museums &amp; Landmarks</span> • <span>🏟 Stadium Stop</span> • <span>📶 Wi-Fi</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Doha%20City%20Tour%20(8%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Doha%20City%20Tour%20(8%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Doha%20City%20Tour%20(8%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Desert Safari (4 Hrs) -->
+        <div class="luxury-card reveal" data-category="desert">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/dessert-safari-4hr-1000x600.webp" alt="Qatar Desert Safari 4 Hours Inland Sea" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Desert &amp; West Coast</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 5.0</span>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Desert Safari (4 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Experience the exhilaration of driving over Qatar’s sand dunes to the Inland Sea border. Available as a sunrise or sunset trip with optional camel riding, falconry, and sandboarding.</p>
+            <div class="card-specs-row">
+              <span>🏜 Inland Sea</span> • <span>🌅 Sunrise or Sunset</span> • <span>🚙 4x4 Safari</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Desert%20Safari%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Desert%20Safari%20(4%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Desert%20Safari%20(4%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Desert Safari (8 Hrs) -->
+        <div class="luxury-card reveal delay-1" data-category="desert">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/desert-8hr-1000x600.webp" alt="Desert Safari 8 Hours 5 Star Desert Camp" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Desert &amp; West Coast</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 5.0</span>
+              <span class="avatar-joined-text">⏱ 8 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Desert Safari (8 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Full-day desert expedition featuring exhilarating dune bashing, scenic stops at Khor Al Adaid Inland Sea, and dining at a 5-star desert camp, plus optional camel riding, quad biking, and sandboarding.</p>
+            <div class="card-specs-row">
+              <span>🏜 Inland Sea</span> • <span>⛺ 5-Star Camp</span> • <span>🍽 Lunch/Dinner Stop</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Desert%20Safari%20(8%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Desert%20Safari%20(8%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Desert%20Safari%20(8%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Sheikh Faisal Museum & Mathaf -->
+        <div class="luxury-card reveal delay-2" data-category="culture">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/sheikh faisal museum and mathaf.webp" alt="Sheikh Faisal Bin Qassim Museum and Mathaf" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Culture &amp; Heritage</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Sheikh Faisal Museum &amp; Mathaf</h3>
+            </div>
+            <p class="card-desc-text">Visit Sheikh Faisal Bin Qassim Al Thani’s extraordinary private museum featuring classic cars, rare carpets, armory, and Islamic artifacts, paired with Mathaf’s vast modern and contemporary art collection.</p>
+            <div class="card-specs-row">
+              <span>🏛 FBQ Museum</span> • <span>🎨 Mathaf Art</span> • <span>🚙 Private Guide</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Sheikh%20Faisal%20Museum%20%26%20Mathaf%20Tour" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Sheikh%20Faisal%20Museum%20%26%20Mathaf&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Sheikh%20Faisal%20Museum%20%26%20Mathaf%20Tour.%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. North Heritage Tour (6 Hrs) -->
+        <div class="luxury-card reveal" data-category="culture">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/North-Heritage-Tours-1000x600.webp" alt="North Heritage Tour Al Zubara Fort Qatar" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Culture &amp; Heritage</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 6 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">North Heritage Tour (6 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Journey north through Qatar’s past: Zubara Fort, Al Thagab Fort, Al Rakayat Fort, Al Jassasiya rock carvings, abandoned villages, Al Ruwais historic mosque, and a scenic sunset pause.</p>
+            <div class="card-specs-row">
+              <span>🏰 Historic Forts</span> • <span>🪨 Al Jassasiya</span> • <span>🌅 Sunset View</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20North%20Heritage%20Tour%20(6%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20North%20Heritage%20Tour%20(6%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20North%20Heritage%20Tour%20(6%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Kayaking Purple Island (5 Hrs) -->
+        <div class="luxury-card reveal delay-1" data-category="marine">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/kayaking-purple-island.webp" alt="Kayaking Purple Island Al Thakira Mangroves" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Marine &amp; Nature</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 5 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Kayaking Purple Island (5 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Paddle north of Doha through Al Thakira’s hidden coastal mangroves—ideal for all ages, offering serene emerald waterways, coastal birdlife, and an unforgettable mangrove sunset.</p>
+            <div class="card-specs-row">
+              <span>🛶 Guided Kayaks</span> • <span>🌿 Al Thakira</span> • <span>🌅 Sunset Paddle</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20Kayaking%20Purple%20Island%20(5%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Kayaking%20Purple%20Island%20(5%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20Kayaking%20Purple%20Island%20(5%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. North of Qatar Tour (4 Hrs) -->
+        <div class="luxury-card reveal delay-2" data-category="culture">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/Doha-Private-North-Qatar-Tour_-Mangroves-Island-Al-Zubarah-Fort-1000x600.webp" alt="North of Qatar Tour Al Khor and Zubara Fort" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Culture &amp; Heritage</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">North of Qatar Tour (4 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Discover the fishing town of Al Khor, Qatar’s UNESCO World Heritage Al Zubara Fort with stunning sunset views, and Olafur Eliasson’s public desert artwork “Shadows Travelling on the Sea of the Day”.</p>
+            <div class="card-specs-row">
+              <span>🏛 UNESCO Zubara</span> • <span>🎨 Olafur Eliasson</span> • <span>📍 Al Khor</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20North%20of%20Qatar%20Tour%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20North%20of%20Qatar%20Tour%20(4%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20North%20of%20Qatar%20Tour%20(4%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Zekreet & Richard Serra Tour (5 Hrs) -->
+        <div class="luxury-card reveal" data-category="desert">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/zakreet-and-richard-serra-tour.webp" alt="Zekreet and Richard Serra East-West Installation" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Desert &amp; West Coast</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 5.0</span>
+              <span class="avatar-joined-text">⏱ 5 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Zekreet &amp; Richard Serra Tour (5 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Journey across Qatar’s western semi-desert to see dramatic limestone mushroom rock formations, Richard Serra’s monumental East-West/West-East steel sculptures, and Zekreet beachside.</p>
+            <div class="card-specs-row">
+              <span>🗿 East-West/West-East</span> • <span>🪨 Rock Formations</span> • <span>🏖 Zekreet</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Zekreet%20%26%20Richard%20Serra%20Tour%20(5%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Zekreet%20%26%20Richard%20Serra%20Tour%20(5%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Zekreet%20%26%20Richard%20Serra%20Tour%20(5%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. Islamic Cultural Tour (4 Hrs) -->
+        <div class="luxury-card reveal delay-1" data-category="culture">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/islamic cultural.webp" alt="Islamic Cultural Tour Al Fanar Spiral Mosque" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Culture &amp; Heritage</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Islamic Cultural Tour (4 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Explore Islam’s architectural and cultural heritage in Qatar at Al Fanar Islamic Cultural Centre (Spiral Mosque) and the iconic Education City Mosque built on five Qur’anic pillars.</p>
+            <div class="card-specs-row">
+              <span>🕌 Al Fanar</span> • <span>🏛 QF Mosque</span> • <span>👗 Modest Attire</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Islamic%20Cultural%20Tour%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Islamic%20Cultural%20Tour%20(4%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Islamic%20Cultural%20Tour%20(4%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12. Shopping Tour (4 Hrs) -->
+        <div class="luxury-card reveal delay-2" data-category="city">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/shopping-tour.webp" alt="Doha Luxury and Souq Waqif Shopping Tour" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">City &amp; Architecture</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.8</span>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Shopping Tour (4 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">A bespoke Doha shopping itinerary tailored to your tastes—from luxury designer boutiques, gold, and perfumes to bargaining for spices, oud, and traditional gifts in Souq Waqif.</p>
+            <div class="card-specs-row">
+              <span>🛍 Malls &amp; Souqs</span> • <span>🚙 Door-to-Door</span> • <span>🗣 Guide</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Shopping%20Tour%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Shopping%20Tour%20(4%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Shopping%20Tour%20(4%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 13. Architecture Tour (4 Hrs) -->
+        <div class="luxury-card reveal" data-category="city">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/architecturel-tour.webp" alt="Doha Award-Winning Modern Architecture Tour" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">City &amp; Architecture</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Architecture Tour (4 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Uncover Qatar’s award-winning skyline and architectural masterpieces with a specialized guide sharing the cultural inspiration, engineering, and vision behind Doha’s iconic structures.</p>
+            <div class="card-specs-row">
+              <span>🏙 Iconic Skyline</span> • <span>📐 Specialist Guide</span> • <span>📶 Wi-Fi</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Architecture%20Tour%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Architecture%20Tour%20(4%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Architecture%20Tour%20(4%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 14. Stadium Tour (5 Hrs) -->
+        <div class="luxury-card reveal delay-1" data-category="city">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/stadium-tour.webp" alt="Qatar FIFA World Cup Stadiums Tour" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">City &amp; Architecture</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 5 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Stadium Tour (5 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Visit Qatar’s FIFA World Cup stadiums up close from the outside across multiple municipalities while your guide shares the inspiring design stories by local and world-famous architects.</p>
+            <div class="card-specs-row">
+              <span>🏟 World Cup Venues</span> • <span>🗣 Architecture Story</span> • <span>📶 Wi-Fi</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Stadium%20Tour%20(5%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Stadium%20Tour%20(5%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Stadium%20Tour%20(5%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 15. Fishing Tour – Doha Old Port (4–6 Hrs) -->
+        <div class="luxury-card reveal delay-2" data-category="marine">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/OLD-DOHA-PORT-1000x600-fishing-tour.webp" alt="Fishing Tour departing Doha Old Port" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Marine &amp; Nature</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 4–6 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Fishing Tour – Doha Old Port (4–6 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Traditional Arabian Gulf deep-sea fishing adventure departing from historic Doha Old Port, aboard a private equipped boat with expert crew, fishing gear, and refreshments.</p>
+            <div class="card-specs-row">
+              <span>⚓ Doha Old Port</span> • <span>🎣 Crew &amp; Gear</span> • <span>🚤 Private Boat</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Fishing%20Tour%20at%20Doha%20Old%20Port" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Fishing%20Tour%20Doha%20Old%20Port&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Fishing%20Tour%20%E2%80%93%20Doha%20Old%20Port.%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 16. Overnight Camping in the Desert (8 Hrs) -->
+        <div class="luxury-card reveal" data-category="desert">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/overnight-desert-camping-1000x600.webp" alt="Overnight Camping in Qatar Desert 5 Star Camp" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Desert &amp; West Coast</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 5.0</span>
+              <span class="avatar-joined-text">⏱ 8 Hours / Overnight</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Overnight Camping in the Desert (8 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Dune bashing across rolling sands to the Inland Sea, followed by an air-conditioned 5-star desert camp stay with meals and optional camel riding, quad biking, falcon handling, and sandboarding.</p>
+            <div class="card-specs-row">
+              <span>⛺ 5-Star Camp</span> • <span>🍽 Meals Included</span> • <span>🏜 Inland Sea</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20Overnight%20Camping%20in%20the%20Desert" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Overnight%20Camping%20in%20the%20Desert&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20Overnight%20Camping%20in%20the%20Desert.%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 17. Dhow Boat & Yacht Trip (1 Hr) -->
+        <div class="luxury-card reveal delay-1" data-category="marine">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/dubai-dhow-cruise-3-1000x600-yatch-trip.webp" alt="Traditional Wooden Dhow Boat and Yacht Trip Doha" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Marine &amp; Nature</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 1 Hour</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Dhow Boat &amp; Yacht Trip (1 Hr)</h3>
+            </div>
+            <p class="card-desc-text">Experience Qatar’s proud seafaring heritage aboard a traditional wooden Dhow or yacht, cruising the Corniche waters for panoramic views of Doha’s spectacular illuminated skyline.</p>
+            <div class="card-specs-row">
+              <span>⛵ Traditional Dhow</span> • <span>🌆 Skyline Views</span> • <span>📶 Wi-Fi</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Dhow%20Boat%20%26%20Yacht%20Trip%20(1%20Hr)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Dhow%20Boat%20%26%20Yacht%20Trip%20(1%20Hr)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Dhow%20Boat%20%26%20Yacht%20Trip%20(1%20Hr).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 18. Majlis Experience (2 Hrs) -->
+        <div class="luxury-card reveal delay-2" data-category="culture">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/majlis-experience.webp" alt="Traditional Qatari Majlis Hospitality Experience" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Culture &amp; Heritage</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 5.0</span>
+              <span class="avatar-joined-text">⏱ 2 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Majlis Experience (2 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Step inside an authentic Qatari Majlis to experience genuine hospitality—savoring Arabic coffee, tea, traditional sweets, and engaging stories in the heart of local social tradition.</p>
+            <div class="card-specs-row">
+              <span>☕ Arabic Qahwa</span> • <span>🏛 Real Majlis</span> • <span>🚙 Transport</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Majlis%20Experience%20(2%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Majlis%20Experience%20(2%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Majlis%20Experience%20(2%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 19. Camel Racing (4 Hrs) -->
+        <div class="luxury-card reveal" data-category="tradition">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/camel-racing.webp" alt="Al Shahaniya Camel Racing Track Qatar" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Equestrian &amp; Falconry</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Camel Racing (4 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Travel to Qatar’s famous Al Shahaniya racetrack during racing season—go behind the scenes, meet the camels, witness start and finish lines, and drive alongside the live race track.</p>
+            <div class="card-specs-row">
+              <span>🐪 Al Shahaniya</span> • <span>🏁 Live Trackside</span> • <span>🚙 Transfers</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Camel%20Racing%20Tour%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Camel%20Racing%20(4%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20Camel%20Racing%20(4%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 20. Arabian Horse Racing (4 Hrs) -->
+        <div class="luxury-card reveal delay-1" data-category="tradition">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/arabian-horse-race.webp" alt="Arabian Horse Racing at Qatar Racing and Equestrian Club" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Equestrian &amp; Falconry</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 4.9</span>
+              <span class="avatar-joined-text">⏱ 4 Hours</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Arabian Horse Racing (4 Hrs)</h3>
+            </div>
+            <p class="card-desc-text">Attend live purebred Arabian and international races at Qatar Racing &amp; Equestrian Club (QREC), with hospitality seating and potential Emiri Chamber viewing access. Semi-formal attire required.</p>
+            <div class="card-specs-row">
+              <span>🐎 QREC Venue</span> • <span>👔 Semi-Formal</span> • <span>🚙 Transfers</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Arabian%20Horse%20Racing%20Tour%20(4%20Hrs)" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Arabian%20Horse%20Racing%20(4%20Hrs)&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20Arabian%20Horse%20Racing%20(4%20Hrs).%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 21. Falcon Training Experience -->
+        <div class="luxury-card reveal delay-2" data-category="tradition">
+          <div class="luxury-card-media">
+            <img src="images/tour packages/falconryexperiencesheaderjpg-1000x600.avif" alt="Falcon Training Experience Falcon Souq Qatar" class="luxury-card-img" loading="lazy" decoding="async">
+            <span class="card-floating-badge">Equestrian &amp; Falconry</span>
+          </div>
+          <div class="luxury-card-body">
+            <div class="card-social-row">
+              <span class="card-rating-wrap">★ 5.0</span>
+              <span class="avatar-joined-text">⏱ 90 Mins (+ Transport)</span>
+            </div>
+            <div class="card-title-price-row">
+              <h3 class="card-title-text">Falcon Training Experience</h3>
+            </div>
+            <p class="card-desc-text">Discover Qatar’s revered falconry heritage at the Falcon Souq and Falcon Hospital—meet master breeders and trainers, hold a falcon yourself, and capture unforgettable photographs.</p>
+            <div class="card-specs-row">
+              <span>🦅 Falcon Souq</span> • <span>📸 Hands-On Photo</span> • <span>🚙 Transport</span>
+            </div>
+            <div class="card-booking-actions">
+              <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20want%20to%20book%20the%20Falcon%20Training%20Experience" target="_blank" rel="noopener noreferrer" class="card-btn-whatsapp">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.312.045-.693.072-2.115-.515-1.817-.751-2.986-2.6-3.077-2.721-.088-.122-.729-.97-.729-1.854 0-.883.462-1.319.626-1.498.163-.18.356-.226.474-.226.119 0 .237.002.34.007.108.005.253-.041.396.3.148.35.503 1.226.547 1.316.044.09.074.195.015.313-.059.12-.089.195-.178.299-.089.105-.187.234-.267.315-.09.09-.183.188-.079.368.104.18.463.766.994 1.239.684.61 1.26.8 1.44.89.18.09.284.075.39-.045.105-.12.449-.523.568-.703.12-.18.239-.15.399-.09.16.06 1.015.479 1.189.566.175.086.291.13.334.205.044.075.044.436-.1.841z"/></svg>
+                <span>WhatsApp</span>
+              </a>
+              <a href="mailto:info@oxfordadventuretourism.com?subject=Inquiry%20-%20Falcon%20Training%20Experience&body=Hello%20Oxford%20Adventure%20Tourism%2C%0A%0AI%20would%20like%20to%20inquire%20about%20booking%20the%20Falcon%20Training%20Experience.%0A%0AThank%20you!" class="card-btn-mail">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Custom VIP Itinerary CTA -->
+    <section class="luxury-section" style="padding-top: 0;">
+      <div class="concierge-booking-box reveal">
+        <div class="concierge-info-col">
+          <span class="section-tag-caps">✦ Tailored For You</span>
+          <h3>Standard Package Inclusions</h3>
+          <p>
+            Every Oxford Adventure Tourism tour is customizable for families, executives, and private groups across Qatar with door-to-door hotel or airport pick-up.
+          </p>
+          <ul class="signature-features-list">
+            <li>Air-conditioned private transportation &amp; onboard Wi-Fi</li>
+            <li>Licensed English-speaking guide throughout the journey</li>
+            <li>Complimentary mineral water, tea/coffee or cool beverage &amp; light snack</li>
+          </ul>
+          <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20customize%20a%20Qatar%20Tour%20Package" target="_blank" rel="noopener noreferrer" class="btn-pill-solid">
+            Plan Custom Tour on WhatsApp 💬
+          </a>
+        </div>
+
+        <div class="quick-card-item concierge-guarantee-card">
+          <span class="quick-card-label">VIP Guarantee</span>
+          <h4 style="font-family: var(--font-display); font-size: 1.4rem; color: #FFFFFF; margin: 8px 0 14px;">Private &amp; Flexible</h4>
+          <p style="font-size: 0.92rem; line-height: 1.6;">
+            Every booking is handled directly by our Doha concierge with flexible sunrise, afternoon, full-day, and weekend scheduling options.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Luxury Editorial Footer -->
+  <footer class="luxury-editorial-footer">
+    <div class="footer-inner-max">
+      <div class="footer-top-grid">
+
+        <div class="footer-brand-summary">
+          <div class="footer-brand-logo-wrap">
+            <img src="images/Vector-Smart-Object.png" alt="Oxford Adventure Tourism Logo" loading="lazy" decoding="async">
+            <div class="brand-name-group">
+              <span class="brand-main">OXFORD</span>
+              <span class="brand-tagline">Adventure Tourism</span>
+            </div>
+          </div>
+          <p class="footer-desc-text">
+            Oxford Adventure Tourism W.L.L. is Doha’s premier luxury adventure and transportation operator. Licensed by Qatar Tourism, delivering curated city tours, desert safaris, heritage journeys, and chauffeur mobility.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-col-header">Navigation</h4>
+          <ul class="footer-nav-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="packages.html">Tour Packages</a></li>
+            <li><a href="services.html">Transportation Services</a></li>
+            <li><a href="about.html">About Our Fleet</a></li>
+            <li><a href="contact.html">Concierge Desk</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-header">Popular Packages</h4>
+          <ul class="footer-nav-links-list">
+            <li><a href="packages.html">Doha City Tour (4 / 8 Hrs)</a></li>
+            <li><a href="packages.html">Desert Safari (4 / 8 Hrs)</a></li>
+            <li><a href="packages.html">Zekreet &amp; Richard Serra</a></li>
+            <li><a href="packages.html">Kayaking Purple Island</a></li>
+            <li><a href="packages.html">North Heritage Tour</a></li>
+            <li><a href="services.html">Chauffeur &amp; Airport</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-header">Doha Concierge</h4>
+          <div class="footer-contact-details">
+            <p>📍 Doha, State of Qatar</p>
+            <p>📞 Phone: <a href="tel:+97472001133">+974 7200 1133</a></p>
+            <p>💬 WhatsApp: <a href="https://wa.me/97472001133" target="_blank" rel="noopener noreferrer">+974 7200 1133</a></p>
+            <p>✉️ Email: <a href="mailto:info@oxfordadventuretourism.com">info@oxfordadventure...</a></p>
+            <p style="color: #38BDF8; font-weight: 600;">🕒 Open Daily: 07:00 – 22:00 AST</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-row">
+        <div>© 2026 Oxford Adventure Tourism W.L.L. All rights reserved. Licensed in the State of Qatar.</div>
+        <div>Curated Luxury Tour Packages • Doha, Qatar</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/97472001133?text=Hello%20Oxford%20Adventure%20Tourism%2C%20I%20would%20like%20to%20inquire%20about%20your%20Tour%20Packages"
+     class="floating-whatsapp-action" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    💬
+  </a>
+
+  <!-- Floating Scroll To Top Button -->
+  <button class="floating-scroll-up-btn" id="scrollTopBtn" aria-label="Back to Top">
+    ↑
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

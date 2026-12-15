@@ -21,8 +21,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const heroOceanVideo = document.getElementById('heroOceanVideo');
 
   let introAudioActive = false;
-  let introDismissed = true;
+  let introDismissed = false;
   let introTimeoutId = null;
+  let introWatchdogId = null;
   let heroVideoLoaded = false;
 
   function ensureHeroVideoStreaming() {
@@ -49,7 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
       heroOceanVideo.play().catch(() => {});
     });
 
-    // Defer 20MB hero video download until after initial load completes so tab never hangs
+    // Defer hero video download until after load so intro video gets priority bandwidth
     if (document.readyState === 'complete') {
       ensureHeroVideoStreaming();
     } else {
@@ -70,6 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!introOverlay || introDismissed) return;
     introDismissed = true;
     clearTimeout(introTimeoutId);
+    clearTimeout(introWatchdogId);
     introOverlay.classList.add('fade-out');
     document.body.classList.remove('intro-active');
     playHeroVideoFromStart();
@@ -88,7 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
     try {
       introVideo.muted = false;
       introVideo.volume = 1.0;
-      if (introVideo.currentTime > 0.8) {
+      if (introVideo.currentTime > 0.8 && introVideo.currentTime < 2.5) {
         introVideo.currentTime = 0;
       }
       const p = introVideo.play();
@@ -100,48 +102,73 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (e) {}
   }
 
-  function startIntro() {
+  function startIntro(isReplay = false) {
     if (!introOverlay || !introVideo) return;
     introDismissed = false;
     introAudioActive = false;
     clearTimeout(introTimeoutId);
+    clearTimeout(introWatchdogId);
     introOverlay.style.display = '';
     introOverlay.classList.remove('fade-out');
     document.body.classList.add('intro-active');
+
     if (heroOceanVideo) {
       try {
         heroOceanVideo.pause();
       } catch (e) {}
     }
-    if (introVideo.readyState === 0) {
-      introVideo.load();
-    }
-    introVideo.currentTime = 0;
-    introVideo.muted = false;
-    introVideo.volume = 1.0;
 
-    const playPromise = introVideo.play();
-    if (playPromise !== undefined) {
-      playPromise.then(() => {
-        introAudioActive = true;
-      }).catch(() => {
-        introVideo.muted = true;
+    if (isReplay) {
+      introVideo.currentTime = 0;
+      introVideo.muted = false;
+      introVideo.volume = 1.0;
+      const replayPromise = introVideo.play();
+      if (replayPromise !== undefined) {
+        replayPromise.then(() => {
+          introAudioActive = true;
+        }).catch(() => {
+          introVideo.muted = true;
+          introVideo.play().catch(() => closeIntro());
+        });
+      }
+    } else {
+      // Initial load: start/continue muted autoplay immediately without jarring restarts
+      introVideo.muted = true;
+      if (introVideo.paused) {
         introVideo.play().catch(() => closeIntro());
-      });
+      }
     }
+
+    // Watchdog: if video fails to start progressing within 3s, don't trap user on white screen
+    introWatchdogId = setTimeout(() => {
+      if (!introDismissed && introVideo.currentTime < 0.05 && introVideo.paused) {
+        closeIntro();
+      }
+    }, 3000);
 
     // Safety fallback if video finishes or stalls
     introTimeoutId = setTimeout(() => {
       if (introOverlay && !introOverlay.classList.contains('fade-out')) {
         closeIntro();
       }
-    }, 9000);
+    }, 8500);
   }
 
   if (introOverlay && introVideo) {
-    // Render main site immediately without a blocking white intro screen
-    introOverlay.classList.add('fade-out');
-    document.body.classList.remove('intro-active');
+    const navEntries = (window.performance && performance.getEntriesByType) ? performance.getEntriesByType('navigation') : [];
+    const isReload = navEntries.length > 0 && navEntries[0].type === 'reload';
+    const isFirstOpen = !sessionStorage.getItem('oxford_intro_shown');
+
+    if (isReload || isFirstOpen) {
+      sessionStorage.setItem('oxford_intro_shown', 'true');
+      startIntro(false);
+    } else {
+      introOverlay.classList.add('fade-out');
+      introOverlay.style.display = 'none';
+      document.body.classList.remove('intro-active');
+      introDismissed = true;
+      playHeroVideoFromStart();
+    }
 
     introVideo.addEventListener('ended', closeIntro);
     introVideo.addEventListener('error', closeIntro);
@@ -174,7 +201,7 @@ document.addEventListener('DOMContentLoaded', () => {
     replayBtn.addEventListener('click', (e) => {
       e.preventDefault();
       window.scrollTo({ top: 0, behavior: 'smooth' });
-      startIntro();
+      startIntro(true);
     });
   }
 
@@ -262,6 +289,40 @@ document.addEventListener('DOMContentLoaded', () => {
     revealElements.forEach(el => revealObserver.observe(el));
   } else {
     revealElements.forEach(el => el.classList.add('active'));
+  }
+
+  // Services Page Bidirectional Scroll Animation (slide in from side & fade out when leaving)
+  const servicePanels = document.querySelectorAll('.service-scroll-panel');
+  if (servicePanels.length > 0) {
+    if ('IntersectionObserver' in window) {
+      const serviceObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+          } else {
+            entry.target.classList.remove('in-view');
+          }
+        });
+      }, {
+        threshold: 0.14,
+        rootMargin: '-25px 0px -25px 0px'
+      });
+
+      servicePanels.forEach(panel => serviceObserver.observe(panel));
+    } else {
+      servicePanels.forEach(panel => panel.classList.add('in-view'));
+    }
+  }
+
+  // Services Page Hero Slideshow (cycle all 7 service photos every 2 seconds)
+  const servicesHeroSlides = document.querySelectorAll('#servicesHeroSlideshow .hero-slide-img');
+  if (servicesHeroSlides.length > 1) {
+    let activeSlideIdx = 0;
+    setInterval(() => {
+      servicesHeroSlides[activeSlideIdx].classList.remove('active');
+      activeSlideIdx = (activeSlideIdx + 1) % servicesHeroSlides.length;
+      servicesHeroSlides[activeSlideIdx].classList.add('active');
+    }, 2000);
   }
 
   // =========================================================================
@@ -667,6 +728,35 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     requestAnimationFrame(animatePlane);
+  }
+
+  // =========================================================================
+  // 13. GENERAL FAQS ACCORDION
+  // =========================================================================
+  const faqButtons = document.querySelectorAll('.faq-question-btn');
+  if (faqButtons.length > 0) {
+    faqButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const list = btn.closest('.faq-accordion-list');
+        if (!item) return;
+
+        const isOpen = item.classList.contains('open');
+
+        if (list) {
+          list.querySelectorAll('.faq-item.open').forEach(openItem => {
+            openItem.classList.remove('open');
+            const openBtn = openItem.querySelector('.faq-question-btn');
+            if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+          });
+        }
+
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
   }
 
 });

@@ -15,6 +15,7 @@ const MIME_TYPES = {
   '.webm': 'video/webm',
   '.webp': 'image/webp',
   '.woff2': 'font/woff2',
+  '.avif': 'image/avif',
   '.json': 'application/json'
 };
 
